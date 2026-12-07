@@ -1,0 +1,30 @@
+{
+  "timestamp": "2026-04-29T19:36:34.828588",
+  "num_samples": 5,
+  "eval_top_k": 5,
+  "llm_model": "gemma3:12b",
+  "embed_model": "nomic-embed-text",
+  "reranker_enabled": true,
+  "reranker_model": "jinaai/jina-reranker-v2-base-multilingual",
+  "has_ground_truth": true,
+  "comparison_hygiene": {
+    "rebuild_before_eval_recommended": true,
+    "recommended_command": "python backend/api-server-ollama2rag/batch_ingest.py --rebuild",
+    "reason": "Use a clean Qdrant collection before version-to-version eval comparisons to avoid incremental-ingest contamination.",
+    "duplicate_source_chunk_groups_detected": 31,
+    "duplicate_source_chunk_instances_detected": 37,
+    "rebuild_strongly_recommended": true
+  },
+  "source_relative_path": "backend/api-server-ollama2rag/ragas_eval/results/eval_20260429_193634.json",
+  "source_sha256": "be355899f2125e7dc61b1249a6b273030ac0f04e5bfeb5b9737f33703649415e",
+  "visualization_only": true,
+  "scores": {
+    "faithfulness": 0.6941,
+    "answer_relevancy": 0.498,
+    "noise_sensitivity(mode=relevant)": 0.4359,
+    "llm_context_precision_with_reference": 0.8133,
+    "context_recall": 0.9333,
+    "context_entity_recall": 0.0,
+    "factual_correctness(mode=f1)": 0.428
+  }
+}

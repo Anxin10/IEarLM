@@ -1,0 +1,6 @@
+﻿metric,gemma3_12b_fixed_ctx,medgemma2_e4b_fixed_ctx,delta,direction,note
+faithfulness,0.4461,0.6089,0.1628,higher,N=5 fixed contexts
+answer_relevancy,0.5216,0.5497,0.0281,higher,N=5 fixed contexts
+factual_correctness_f1,0.486,0.502,0.016,higher,N=5 fixed contexts
+noise_sensitivity_paired,0.1131,0.1458,0.0327,lower,Paired N=3 valid questions
+avg_generation_ms,3685.4,2354.2,-1331.2,lower,N=5 fixed contexts

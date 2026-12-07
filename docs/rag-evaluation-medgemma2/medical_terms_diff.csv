@@ -1,0 +1,26 @@
+﻿zh_term,en_expected,gemma3_zh2en,gemma3_zh2en_ok,medgemma2_zh2en,medgemma2_zh2en_ok,gemma3_en2zh,gemma3_en2zh_ok,medgemma2_en2zh,medgemma2_en2zh_ok
+鼓膜穿孔,tympanic membrane perforation,Perforated tympanic membrane,False,Tympanic membrane perforation,True,鼓膜穿孔,True,鼓膜穿孔,True
+急性中耳炎,acute otitis media,Acute otitis media,True,Acute otitis media,True,急性中耳炎,True,急性中耳炎,True
+積液性中耳炎,otitis media with effusion,Serous otitis media,True,Serous otitis media,True,滲出性中耳炎,True,中耳滲液,False
+鼓膜硬化,tympanosclerosis,Otosclerosis,False,Tympanosclerosis,True,鼓膜硬化症,True,鼓膜硬化,True
+膽脂瘤,cholesteatoma,Gallbladder polyps,False,Cholesterol cyst,False,膽脂瘤,True,乳突腫,False
+耳漏,otorrhea,Otorrhea,True,Otitis media,False,耳漏,True,尿液溢出,False
+耳痛,otalgia,Earache,True,Ear pain,True,耳痛,True,疼痛,False
+耳鳴,tinnitus,Tinnitus,True,Tinnitus,True,耳鳴,True,耳鳴,True
+傳導性聽力損失,conductive hearing loss,Conductive hearing loss,True,Conductive hearing loss,True,傳導性聽力損失,True,傳導性聽力損失,True
+氣骨導差,air-bone gap,Thoracic outlet syndrome,False,Qi and bone deficiency,False,氣骨隙,False,氣道骨間隙,False
+純音聽力圖,pure tone audiogram,Pure-tone audiometry,False,Pure tone audiogram,True,純音聽力圖,True,純音聽力圖,True
+聽小骨鏈,ossicular chain,Sesamoid bones,False,Tympanic membrane,False,鬩骨鏈,False,耳小骨鏈,False
+鐙骨足板,stapes footplate,Stapes footplate,True,Calcaneal tuberosity,False,鐙骨底板,True,顳骨砧骨板,False
+錘骨,malleus,Malleus,True,Tibia,False,錘骨,True,顳骨小耳帶,False
+鼓膜成形術,myringoplasty,Tympanoplasty,True,Tympanoplasty,True,鼓膜縫合術,False,鼓膜成形術,True
+乳突炎,mastoiditis,Mastoiditis,True,Mastoiditis,True,頦骨竇炎,False,乳突炎,True
+耳咽管功能障礙,eustachian tube dysfunction,Eustachian tube dysfunction,True,Eustachian tube dysfunction,True,耳咽管功能不全,False,耳咽管功能障礙,True
+氣壓傷,barotrauma,Barotrauma,True,Traumatic pneumothorax,False,氣壓傷,True,氣壓創傷,True
+耳毒性,ototoxicity,Ototoxicity,True,Ototoxicity,True,耳毒性,True,耳毒性,True
+弛緩部,pars flaccida,Relaxin,False,Relaxed part,False,鬆弛性壁,False,弛緩性,False
+緊張部,pars tensa,Trigger point,False,Tension point,False,張力膜,False,鼓膜,False
+肉芽組織,granulation tissue,Granulation tissue,True,Granulation tissue,True,肉芽組織,True,肉芽組織,True
+角化鱗狀上皮,keratinized squamous epithelium,Keratinizing squamous epithelium,True,Keratinized squamous epithelium,True,角化鱗狀上皮,True,角質化鱗狀上皮,False
+顏面神經麻痺,facial nerve palsy,Facial nerve palsy,True,Facial nerve paralysis,False,顏面神經麻痺,True,面神經麻痺,True
+內視鏡鼓膜成形術,endoscopic myringoplasty,Tympanoplasty with endoscopic assistance,False,Endoscopic tympanoplasty,True,耳鏡鼓膜縫合術,False,內視鏡鼓膜成形術,True

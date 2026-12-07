@@ -1,6 +1,5 @@
-version: "3.9"
-
 services:
+
   qdrant:
     image: qdrant/qdrant:v1.10.0
     container_name: iear-lm-qdrant
@@ -18,6 +17,9 @@ services:
   ollama:
     image: ollama/ollama:latest
     container_name: iear-lm-ollama
+
+    runtime: nvidia
+    # ✅ 啟用 GPU 支援
     ports:
       - "11434:11434"
     volumes:
@@ -29,7 +31,7 @@ services:
           devices:
             - driver: nvidia
               count: all
-              capabilities: [gpu]
+              capabilities: [ gpu ]
     environment:
       - NVIDIA_VISIBLE_DEVICES=all
       - NVIDIA_DRIVER_CAPABILITIES=compute,utility
@@ -39,32 +41,58 @@ services:
     build: ./server
     image: iear-lm-server-api:latest
     container_name: iear-lm-server-api
+
+    # 允許存取主機硬體
+    privileged: true
+
     depends_on:
       - qdrant
       - ollama
     ports:
       - "9000:9000"
+      - "9999:9999" # 耳鏡控制與狀態 API
+      - "8085:8085/udp" # 耳鏡影像傳輸 (UDP)
     volumes:
+
+      - ./server:/app
+
+      # 整個原始碼目錄掛載
+      #- ./server:/app:rw
       # 實時同步模板文件，無需重新構建鏡像
-      - ./server/templates:/app/templates:ro
+      #- ./server/templates:/app/templates:ro
       # 可選：如果需要實時同步 report_data 目錄
-      - ./server/report_data:/app/report_data:rw
+      #- ./server/report_data:/app/report_data:rw
+
+      # 掛載整個裝置目錄
+      - /dev:/dev
     environment:
       # Qdrant連線資訊
       - QDRANT_HOST=qdrant
       - QDRANT_PORT=6333
       - QDRANT_COLLECTION=knowledge_base
+      - QDRANT_UNREVIEWED_COLLECTION=knowledge_base_unreviewed
+      - INCLUDE_UNREVIEWED_KB=${INCLUDE_UNREVIEWED_KB:-0}
+      - CONFIDENCE_GATE_UNREVIEWED=${CONFIDENCE_GATE_UNREVIEWED:-0}
+      - UNREVIEWED_FALLBACK_THRESHOLD=${UNREVIEWED_FALLBACK_THRESHOLD:-0.45}
+      - ADAPTIVE_CASCADE_MODE=${ADAPTIVE_CASCADE_MODE:-off}
+      - CASCADE_CONFIDENCE_THRESHOLD=${CASCADE_CONFIDENCE_THRESHOLD:-0.40}
+      - CASCADE_FALLBACK_MODEL=${CASCADE_FALLBACK_MODEL:-gemma3:12b}
 
       # Ollama連線資訊
       - OLLAMA_HOST=ollama
       - OLLAMA_PORT=11434
-      - LLM_MODEL=gemma3:12b  # 使用 gemma3:12b 模型（如果尚未下載，請運行: docker exec iear-lm-ollama ollama pull gemma3:12b）
+      - LLM_MODEL=${LLM_MODEL:-medgemma2:e4b} # 預設使用 medgemma2:e4b（如尚未下載：docker exec iear-lm-ollama ollama pull medgemma2:e4b）
+      - LLM_THINK=${LLM_THINK:-false}
+      - LLM_TEMPERATURE=${LLM_TEMPERATURE:-0.7}
+      - ENABLE_ENT_GLOSSARY=${ENABLE_ENT_GLOSSARY:-1}
+      - ENABLE_MULTI_QUERY=${ENABLE_MULTI_QUERY:-1}
+      - ENABLE_HYBRID_BM25=${ENABLE_HYBRID_BM25:-1}
 
       # Embedding 模型 (用 ollama 內建或你自訂 embedding 模型名)
       - EMBEDDING_MODEL=nomic-embed-text
 
       # YOLOv7 API 連線資訊（使用主機網絡訪問）
-      - YOLOV7_API_URL=http://host.docker.internal:5000/api
+      - YOLOV7_API_URL=http://host.docker.internal:8222/api
 
     # 添加 extra_hosts 以訪問主機服務
     extra_hosts:
@@ -72,5 +100,32 @@ services:
 
     restart: always
 
+  # iEar STT 服務 (faster-whisper, 語音轉文字)
+  # 來源: https://github.com/gary94418/iEar_STT
+  stt:
+    build:
+      context: ../../iEar_STT-main
+      dockerfile: Dockerfile
+    image: iear-stt:latest
+    container_name: iear-stt
+    ports:
+      - "9100:9100"
+    volumes:
+      - stt_model_cache:/app/model_cache
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    environment:
+      - NVIDIA_VISIBLE_DEVICES=all
+      - NVIDIA_DRIVER_CAPABILITIES=compute,utility
+      - MODELSCOPE_CACHE=/app/model_cache
+      - HF_HOME=/app/model_cache
+    restart: always
+
 volumes:
   ollama_models:
+  stt_model_cache:

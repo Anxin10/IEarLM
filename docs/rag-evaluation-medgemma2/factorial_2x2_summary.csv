@@ -1,0 +1,5 @@
+﻿stage,context_precision,context_recall,faithfulness,answer_relevancy,factual_correctness_f1,noise_sensitivity,avg_ret_ms,avg_gen_ms,avg_tot_ms
+Stage 0: gemma3:12b (Base),0.8078,0.8833,0.5022,0.531,0.532,0.2125,4475.2,6721.2,11196.4
+Stage 2A: gemma3:12b (+Glossary+NewKB),0.8033,0.9,0.4896,0.5044,0.544,0.1823,2798.6,5658.2,8456.8
+Stage 1: medgemma2:e4b (Base),0.85,0.95,0.6089,0.5497,0.502,0.1675,604.2,2354.2,2958.4
+Stage 2B: medgemma2:e4b (+Glossary+NewKB),0.8033,0.95,0.6747,0.5105,0.462,0.3586,1963.6,1476.6,3440.2

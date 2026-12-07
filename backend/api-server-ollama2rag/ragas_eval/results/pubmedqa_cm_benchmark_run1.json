@@ -1,0 +1,1832 @@
+{
+  "timestamp": "2026-12-05T22:29:32.922608",
+  "dataset": "/ragas_eval/pubmedqa/data/pubmedqa_testset.json",
+  "n_samples": 50,
+  "labels": [
+    "yes",
+    "no",
+    "maybe"
+  ],
+  "runs": {
+    "gemma3:12b__no_rag_closedbook": {
+      "model": "gemma3:12b",
+      "use_context": false,
+      "metrics": {
+        "labels": [
+          "yes",
+          "no",
+          "maybe"
+        ],
+        "confusion_matrix": [
+          [
+            3,
+            1,
+            12
+          ],
+          [
+            4,
+            0,
+            19
+          ],
+          [
+            2,
+            0,
+            9
+          ]
+        ],
+        "accuracy": 0.24,
+        "macro_f1": 0.1976,
+        "weighted_f1": 0.1544,
+        "per_class": {
+          "yes": {
+            "precision": 0.3333,
+            "recall": 0.1875,
+            "f1": 0.24,
+            "support": 16
+          },
+          "no": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 23
+          },
+          "maybe": {
+            "precision": 0.225,
+            "recall": 0.8182,
+            "f1": 0.3529,
+            "support": 11
+          }
+        },
+        "n_samples": 50,
+        "avg_latency_ms": 93.6
+      },
+      "details": [
+        {
+          "index": 1,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": true,
+          "latency_ms": 572.8
+        },
+        {
+          "index": 2,
+          "gt": "no",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": false,
+          "latency_ms": 88.8
+        },
+        {
+          "index": 3,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "Maybe",
+          "correct": false,
+          "latency_ms": 87.2
+        },
+        {
+          "index": 4,
+          "gt": "maybe",
+          "pred": "maybe",
+          "raw": "Maybe",
+          "correct": true,
+          "latency_ms": 118.9
+        },
+        {
+          "index": 5,
+          "gt": "maybe",
+          "pred": "maybe",
+          "raw": "Maybe",
+          "correct": true,
+          "latency_ms": 80.1
+        },
+        {
+          "index": 6,
+          "gt": "yes",
+          "pred": "no",
+          "raw": "no",
+          "correct": false,
+          "latency_ms": 78.3
+        },
+        {
+          "index": 7,
+          "gt": "maybe",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": true,
+          "latency_ms": 108.7
+        },
+        {
+          "index": 8,
+          "gt": "maybe",
+          "pred": "maybe",
+          "raw": "Maybe",
+          "correct": true,
+          "latency_ms": 82.1
+        },
+        {
+          "index": 9,
+          "gt": "yes",
+          "pred": "maybe",
+          "raw": "Maybe",
+          "correct": false,
+          "latency_ms": 108.8
+        },
+        {
+          "index": 10,
+          "gt": "maybe",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": true,
+          "latency_ms": 75.8
+        },
+        {
+          "index": 11,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 118.5
+        },
+        {
+          "index": 12,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": true,
+          "latency_ms": 86.4
+        },
+        {
+          "index": 13,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 75.8
+        },
+        {
+          "index": 14,
+          "gt": "yes",
+          "pred": "maybe",
+          "raw": "Maybe",
+          "correct": false,
+          "latency_ms": 75.8
+        },
+        {
+          "index": 15,
+          "gt": "maybe",
+          "pred": "maybe",
+          "raw": "Maybe",
+          "correct": true,
+          "latency_ms": 101.1
+        },
+        {
+          "index": 16,
+          "gt": "yes",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 80.0
+        },
+        {
+          "index": 17,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 76.2
+        },
+        {
+          "index": 18,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "Maybe",
+          "correct": false,
+          "latency_ms": 76.4
+        },
+        {
+          "index": 19,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 76.9
+        },
+        {
+          "index": 20,
+          "gt": "no",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": false,
+          "latency_ms": 76.9
+        },
+        {
+          "index": 21,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "Maybe",
+          "correct": false,
+          "latency_ms": 78.7
+        },
+        {
+          "index": 22,
+          "gt": "maybe",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": true,
+          "latency_ms": 73.7
+        },
+        {
+          "index": 23,
+          "gt": "yes",
+          "pred": "maybe",
+          "raw": "Maybe",
+          "correct": false,
+          "latency_ms": 76.2
+        },
+        {
+          "index": 24,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "Maybe",
+          "correct": false,
+          "latency_ms": 122.9
+        },
+        {
+          "index": 25,
+          "gt": "maybe",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": true,
+          "latency_ms": 86.9
+        },
+        {
+          "index": 26,
+          "gt": "yes",
+          "pred": "maybe",
+          "raw": "Maybe",
+          "correct": false,
+          "latency_ms": 75.8
+        },
+        {
+          "index": 27,
+          "gt": "no",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": false,
+          "latency_ms": 82.2
+        },
+        {
+          "index": 28,
+          "gt": "maybe",
+          "pred": "maybe",
+          "raw": "Maybe",
+          "correct": true,
+          "latency_ms": 76.4
+        },
+        {
+          "index": 29,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 74.0
+        },
+        {
+          "index": 30,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "Maybe",
+          "correct": false,
+          "latency_ms": 85.3
+        },
+        {
+          "index": 31,
+          "gt": "yes",
+          "pred": "maybe",
+          "raw": "Maybe",
+          "correct": false,
+          "latency_ms": 75.8
+        },
+        {
+          "index": 32,
+          "gt": "yes",
+          "pred": "maybe",
+          "raw": "Maybe",
+          "correct": false,
+          "latency_ms": 80.7
+        },
+        {
+          "index": 33,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "Maybe",
+          "correct": false,
+          "latency_ms": 78.1
+        },
+        {
+          "index": 34,
+          "gt": "yes",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 73.8
+        },
+        {
+          "index": 35,
+          "gt": "yes",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 89.7
+        },
+        {
+          "index": 36,
+          "gt": "maybe",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": false,
+          "latency_ms": 88.2
+        },
+        {
+          "index": 37,
+          "gt": "no",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": false,
+          "latency_ms": 74.3
+        },
+        {
+          "index": 38,
+          "gt": "maybe",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": false,
+          "latency_ms": 77.8
+        },
+        {
+          "index": 39,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "Maybe",
+          "correct": false,
+          "latency_ms": 78.6
+        },
+        {
+          "index": 40,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "Maybe",
+          "correct": false,
+          "latency_ms": 75.8
+        },
+        {
+          "index": 41,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 75.5
+        },
+        {
+          "index": 42,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 87.4
+        },
+        {
+          "index": 43,
+          "gt": "yes",
+          "pred": "maybe",
+          "raw": "Maybe",
+          "correct": false,
+          "latency_ms": 74.1
+        },
+        {
+          "index": 44,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 81.7
+        },
+        {
+          "index": 45,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 78.9
+        },
+        {
+          "index": 46,
+          "gt": "yes",
+          "pred": "maybe",
+          "raw": "Maybe",
+          "correct": false,
+          "latency_ms": 83.4
+        },
+        {
+          "index": 47,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": true,
+          "latency_ms": 83.9
+        },
+        {
+          "index": 48,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 79.2
+        },
+        {
+          "index": 49,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 81.0
+        },
+        {
+          "index": 50,
+          "gt": "yes",
+          "pred": "maybe",
+          "raw": "Maybe",
+          "correct": false,
+          "latency_ms": 85.9
+        }
+      ]
+    },
+    "gemma3:12b__with_rag_context": {
+      "model": "gemma3:12b",
+      "use_context": true,
+      "metrics": {
+        "labels": [
+          "yes",
+          "no",
+          "maybe"
+        ],
+        "confusion_matrix": [
+          [
+            9,
+            1,
+            6
+          ],
+          [
+            0,
+            11,
+            12
+          ],
+          [
+            5,
+            1,
+            5
+          ]
+        ],
+        "accuracy": 0.5,
+        "macro_f1": 0.5017,
+        "weighted_f1": 0.5378,
+        "per_class": {
+          "yes": {
+            "precision": 0.6429,
+            "recall": 0.5625,
+            "f1": 0.6,
+            "support": 16
+          },
+          "no": {
+            "precision": 0.8462,
+            "recall": 0.4783,
+            "f1": 0.6111,
+            "support": 23
+          },
+          "maybe": {
+            "precision": 0.2174,
+            "recall": 0.4545,
+            "f1": 0.2941,
+            "support": 11
+          }
+        },
+        "n_samples": 50,
+        "avg_latency_ms": 1813.7
+      },
+      "details": [
+        {
+          "index": 1,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": true,
+          "latency_ms": 895.6
+        },
+        {
+          "index": 2,
+          "gt": "no",
+          "pred": "no",
+          "raw": "no",
+          "correct": true,
+          "latency_ms": 1920.8
+        },
+        {
+          "index": 3,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 1702.9
+        },
+        {
+          "index": 4,
+          "gt": "maybe",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": false,
+          "latency_ms": 1294.7
+        },
+        {
+          "index": 5,
+          "gt": "maybe",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": false,
+          "latency_ms": 1734.2
+        },
+        {
+          "index": 6,
+          "gt": "yes",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 1648.7
+        },
+        {
+          "index": 7,
+          "gt": "maybe",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": false,
+          "latency_ms": 1727.8
+        },
+        {
+          "index": 8,
+          "gt": "maybe",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": true,
+          "latency_ms": 1545.5
+        },
+        {
+          "index": 9,
+          "gt": "yes",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 1503.7
+        },
+        {
+          "index": 10,
+          "gt": "maybe",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": true,
+          "latency_ms": 1710.1
+        },
+        {
+          "index": 11,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 2328.9
+        },
+        {
+          "index": 12,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": true,
+          "latency_ms": 1659.1
+        },
+        {
+          "index": 13,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 1787.0
+        },
+        {
+          "index": 14,
+          "gt": "yes",
+          "pred": "no",
+          "raw": "no",
+          "correct": false,
+          "latency_ms": 2086.9
+        },
+        {
+          "index": 15,
+          "gt": "maybe",
+          "pred": "no",
+          "raw": "no",
+          "correct": false,
+          "latency_ms": 1518.5
+        },
+        {
+          "index": 16,
+          "gt": "yes",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 1511.5
+        },
+        {
+          "index": 17,
+          "gt": "no",
+          "pred": "no",
+          "raw": "no",
+          "correct": true,
+          "latency_ms": 2081.0
+        },
+        {
+          "index": 18,
+          "gt": "no",
+          "pred": "no",
+          "raw": "no",
+          "correct": true,
+          "latency_ms": 1763.0
+        },
+        {
+          "index": 19,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 1738.3
+        },
+        {
+          "index": 20,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 1366.8
+        },
+        {
+          "index": 21,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 1180.0
+        },
+        {
+          "index": 22,
+          "gt": "maybe",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": true,
+          "latency_ms": 1361.0
+        },
+        {
+          "index": 23,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": true,
+          "latency_ms": 1062.9
+        },
+        {
+          "index": 24,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 2665.0
+        },
+        {
+          "index": 25,
+          "gt": "maybe",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": true,
+          "latency_ms": 3572.2
+        },
+        {
+          "index": 26,
+          "gt": "yes",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 3484.4
+        },
+        {
+          "index": 27,
+          "gt": "no",
+          "pred": "no",
+          "raw": "no",
+          "correct": true,
+          "latency_ms": 2749.1
+        },
+        {
+          "index": 28,
+          "gt": "maybe",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": true,
+          "latency_ms": 2727.1
+        },
+        {
+          "index": 29,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 2199.0
+        },
+        {
+          "index": 30,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 1725.9
+        },
+        {
+          "index": 31,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": true,
+          "latency_ms": 1393.4
+        },
+        {
+          "index": 32,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": true,
+          "latency_ms": 1703.9
+        },
+        {
+          "index": 33,
+          "gt": "no",
+          "pred": "no",
+          "raw": "no",
+          "correct": true,
+          "latency_ms": 2013.3
+        },
+        {
+          "index": 34,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": true,
+          "latency_ms": 1812.2
+        },
+        {
+          "index": 35,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": true,
+          "latency_ms": 1767.6
+        },
+        {
+          "index": 36,
+          "gt": "maybe",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": false,
+          "latency_ms": 1889.9
+        },
+        {
+          "index": 37,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 1933.7
+        },
+        {
+          "index": 38,
+          "gt": "maybe",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": false,
+          "latency_ms": 1036.3
+        },
+        {
+          "index": 39,
+          "gt": "no",
+          "pred": "no",
+          "raw": "no",
+          "correct": true,
+          "latency_ms": 1602.4
+        },
+        {
+          "index": 40,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 1625.6
+        },
+        {
+          "index": 41,
+          "gt": "no",
+          "pred": "no",
+          "raw": "no",
+          "correct": true,
+          "latency_ms": 1341.9
+        },
+        {
+          "index": 42,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 1804.8
+        },
+        {
+          "index": 43,
+          "gt": "yes",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 1735.9
+        },
+        {
+          "index": 44,
+          "gt": "no",
+          "pred": "no",
+          "raw": "no",
+          "correct": true,
+          "latency_ms": 1532.2
+        },
+        {
+          "index": 45,
+          "gt": "no",
+          "pred": "no",
+          "raw": "no",
+          "correct": true,
+          "latency_ms": 2260.6
+        },
+        {
+          "index": 46,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": true,
+          "latency_ms": 2061.7
+        },
+        {
+          "index": 47,
+          "gt": "yes",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 1702.7
+        },
+        {
+          "index": 48,
+          "gt": "no",
+          "pred": "no",
+          "raw": "no",
+          "correct": true,
+          "latency_ms": 1774.8
+        },
+        {
+          "index": 49,
+          "gt": "no",
+          "pred": "no",
+          "raw": "no",
+          "correct": true,
+          "latency_ms": 2040.3
+        },
+        {
+          "index": 50,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": true,
+          "latency_ms": 1400.0
+        }
+      ]
+    },
+    "medgemma2:e4b__no_rag_closedbook": {
+      "model": "medgemma2:e4b",
+      "use_context": false,
+      "metrics": {
+        "labels": [
+          "yes",
+          "no",
+          "maybe"
+        ],
+        "confusion_matrix": [
+          [
+            9,
+            2,
+            5
+          ],
+          [
+            10,
+            4,
+            9
+          ],
+          [
+            3,
+            4,
+            4
+          ]
+        ],
+        "accuracy": 0.34,
+        "macro_f1": 0.3307,
+        "weighted_f1": 0.3238,
+        "per_class": {
+          "yes": {
+            "precision": 0.4091,
+            "recall": 0.5625,
+            "f1": 0.4737,
+            "support": 16
+          },
+          "no": {
+            "precision": 0.4,
+            "recall": 0.1739,
+            "f1": 0.2424,
+            "support": 23
+          },
+          "maybe": {
+            "precision": 0.2222,
+            "recall": 0.3636,
+            "f1": 0.2759,
+            "support": 11
+          }
+        },
+        "n_samples": 50,
+        "avg_latency_ms": 86.6
+      },
+      "details": [
+        {
+          "index": 1,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": true,
+          "latency_ms": 1455.4
+        },
+        {
+          "index": 2,
+          "gt": "no",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": false,
+          "latency_ms": 213.9
+        },
+        {
+          "index": 3,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 59.0
+        },
+        {
+          "index": 4,
+          "gt": "maybe",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": true,
+          "latency_ms": 57.5
+        },
+        {
+          "index": 5,
+          "gt": "maybe",
+          "pred": "yes",
+          "raw": "Yes",
+          "correct": false,
+          "latency_ms": 54.8
+        },
+        {
+          "index": 6,
+          "gt": "yes",
+          "pred": "no",
+          "raw": "no",
+          "correct": false,
+          "latency_ms": 61.0
+        },
+        {
+          "index": 7,
+          "gt": "maybe",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": true,
+          "latency_ms": 54.7
+        },
+        {
+          "index": 8,
+          "gt": "maybe",
+          "pred": "no",
+          "raw": "No",
+          "correct": false,
+          "latency_ms": 55.1
+        },
+        {
+          "index": 9,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": true,
+          "latency_ms": 75.5
+        },
+        {
+          "index": 10,
+          "gt": "maybe",
+          "pred": "no",
+          "raw": "No",
+          "correct": false,
+          "latency_ms": 62.4
+        },
+        {
+          "index": 11,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "Maybe",
+          "correct": false,
+          "latency_ms": 95.4
+        },
+        {
+          "index": 12,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": true,
+          "latency_ms": 72.1
+        },
+        {
+          "index": 13,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "Maybe",
+          "correct": false,
+          "latency_ms": 45.8
+        },
+        {
+          "index": 14,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": true,
+          "latency_ms": 53.8
+        },
+        {
+          "index": 15,
+          "gt": "maybe",
+          "pred": "maybe",
+          "raw": "Maybe",
+          "correct": true,
+          "latency_ms": 53.7
+        },
+        {
+          "index": 16,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "Yes",
+          "correct": true,
+          "latency_ms": 59.8
+        },
+        {
+          "index": 17,
+          "gt": "no",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": false,
+          "latency_ms": 58.3
+        },
+        {
+          "index": 18,
+          "gt": "no",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": false,
+          "latency_ms": 46.6
+        },
+        {
+          "index": 19,
+          "gt": "no",
+          "pred": "no",
+          "raw": "No",
+          "correct": true,
+          "latency_ms": 46.4
+        },
+        {
+          "index": 20,
+          "gt": "no",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": false,
+          "latency_ms": 48.4
+        },
+        {
+          "index": 21,
+          "gt": "no",
+          "pred": "no",
+          "raw": "No",
+          "correct": true,
+          "latency_ms": 56.8
+        },
+        {
+          "index": 22,
+          "gt": "maybe",
+          "pred": "no",
+          "raw": "No",
+          "correct": false,
+          "latency_ms": 63.1
+        },
+        {
+          "index": 23,
+          "gt": "yes",
+          "pred": "maybe",
+          "raw": "Maybe",
+          "correct": false,
+          "latency_ms": 65.9
+        },
+        {
+          "index": 24,
+          "gt": "no",
+          "pred": "no",
+          "raw": "No",
+          "correct": true,
+          "latency_ms": 68.7
+        },
+        {
+          "index": 25,
+          "gt": "maybe",
+          "pred": "no",
+          "raw": "No",
+          "correct": false,
+          "latency_ms": 63.8
+        },
+        {
+          "index": 26,
+          "gt": "yes",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 57.1
+        },
+        {
+          "index": 27,
+          "gt": "no",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": false,
+          "latency_ms": 45.9
+        },
+        {
+          "index": 28,
+          "gt": "maybe",
+          "pred": "maybe",
+          "raw": "Maybe",
+          "correct": true,
+          "latency_ms": 47.6
+        },
+        {
+          "index": 29,
+          "gt": "no",
+          "pred": "yes",
+          "raw": "Yes",
+          "correct": false,
+          "latency_ms": 49.1
+        },
+        {
+          "index": 30,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 46.5
+        },
+        {
+          "index": 31,
+          "gt": "yes",
+          "pred": "no",
+          "raw": "no",
+          "correct": false,
+          "latency_ms": 47.3
+        },
+        {
+          "index": 32,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": true,
+          "latency_ms": 47.9
+        },
+        {
+          "index": 33,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "Maybe",
+          "correct": false,
+          "latency_ms": 49.5
+        },
+        {
+          "index": 34,
+          "gt": "yes",
+          "pred": "maybe",
+          "raw": "Maybe",
+          "correct": false,
+          "latency_ms": 47.6
+        },
+        {
+          "index": 35,
+          "gt": "yes",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 47.6
+        },
+        {
+          "index": 36,
+          "gt": "maybe",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": false,
+          "latency_ms": 50.0
+        },
+        {
+          "index": 37,
+          "gt": "no",
+          "pred": "yes",
+          "raw": "Yes",
+          "correct": false,
+          "latency_ms": 47.3
+        },
+        {
+          "index": 38,
+          "gt": "maybe",
+          "pred": "yes",
+          "raw": "Yes",
+          "correct": false,
+          "latency_ms": 58.4
+        },
+        {
+          "index": 39,
+          "gt": "no",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": false,
+          "latency_ms": 54.3
+        },
+        {
+          "index": 40,
+          "gt": "no",
+          "pred": "no",
+          "raw": "No",
+          "correct": true,
+          "latency_ms": 49.8
+        },
+        {
+          "index": 41,
+          "gt": "no",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": false,
+          "latency_ms": 54.1
+        },
+        {
+          "index": 42,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 46.4
+        },
+        {
+          "index": 43,
+          "gt": "yes",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 51.4
+        },
+        {
+          "index": 44,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "Maybe",
+          "correct": false,
+          "latency_ms": 52.9
+        },
+        {
+          "index": 45,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "Maybe",
+          "correct": false,
+          "latency_ms": 54.7
+        },
+        {
+          "index": 46,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "Yes",
+          "correct": true,
+          "latency_ms": 52.8
+        },
+        {
+          "index": 47,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": true,
+          "latency_ms": 50.4
+        },
+        {
+          "index": 48,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "Maybe",
+          "correct": false,
+          "latency_ms": 48.3
+        },
+        {
+          "index": 49,
+          "gt": "no",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": false,
+          "latency_ms": 66.8
+        },
+        {
+          "index": 50,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": true,
+          "latency_ms": 59.5
+        }
+      ]
+    },
+    "medgemma2:e4b__with_rag_context": {
+      "model": "medgemma2:e4b",
+      "use_context": true,
+      "metrics": {
+        "labels": [
+          "yes",
+          "no",
+          "maybe"
+        ],
+        "confusion_matrix": [
+          [
+            14,
+            1,
+            1
+          ],
+          [
+            1,
+            20,
+            2
+          ],
+          [
+            9,
+            2,
+            0
+          ]
+        ],
+        "accuracy": 0.68,
+        "macro_f1": 0.5232,
+        "weighted_f1": 0.624,
+        "per_class": {
+          "yes": {
+            "precision": 0.5833,
+            "recall": 0.875,
+            "f1": 0.7,
+            "support": 16
+          },
+          "no": {
+            "precision": 0.8696,
+            "recall": 0.8696,
+            "f1": 0.8696,
+            "support": 23
+          },
+          "maybe": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 11
+          }
+        },
+        "n_samples": 50,
+        "avg_latency_ms": 242.5
+      },
+      "details": [
+        {
+          "index": 1,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": true,
+          "latency_ms": 225.1
+        },
+        {
+          "index": 2,
+          "gt": "no",
+          "pred": "no",
+          "raw": "no",
+          "correct": true,
+          "latency_ms": 277.9
+        },
+        {
+          "index": 3,
+          "gt": "no",
+          "pred": "no",
+          "raw": "no",
+          "correct": true,
+          "latency_ms": 173.7
+        },
+        {
+          "index": 4,
+          "gt": "maybe",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": false,
+          "latency_ms": 229.5
+        },
+        {
+          "index": 5,
+          "gt": "maybe",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": false,
+          "latency_ms": 245.6
+        },
+        {
+          "index": 6,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": true,
+          "latency_ms": 252.4
+        },
+        {
+          "index": 7,
+          "gt": "maybe",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": false,
+          "latency_ms": 265.4
+        },
+        {
+          "index": 8,
+          "gt": "maybe",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": false,
+          "latency_ms": 313.4
+        },
+        {
+          "index": 9,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": true,
+          "latency_ms": 282.1
+        },
+        {
+          "index": 10,
+          "gt": "maybe",
+          "pred": "no",
+          "raw": "no",
+          "correct": false,
+          "latency_ms": 315.9
+        },
+        {
+          "index": 11,
+          "gt": "no",
+          "pred": "no",
+          "raw": "no",
+          "correct": true,
+          "latency_ms": 352.1
+        },
+        {
+          "index": 12,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": true,
+          "latency_ms": 306.3
+        },
+        {
+          "index": 13,
+          "gt": "no",
+          "pred": "no",
+          "raw": "no",
+          "correct": true,
+          "latency_ms": 266.0
+        },
+        {
+          "index": 14,
+          "gt": "yes",
+          "pred": "no",
+          "raw": "no",
+          "correct": false,
+          "latency_ms": 278.8
+        },
+        {
+          "index": 15,
+          "gt": "maybe",
+          "pred": "no",
+          "raw": "no",
+          "correct": false,
+          "latency_ms": 183.7
+        },
+        {
+          "index": 16,
+          "gt": "yes",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 159.2
+        },
+        {
+          "index": 17,
+          "gt": "no",
+          "pred": "no",
+          "raw": "no",
+          "correct": true,
+          "latency_ms": 127.6
+        },
+        {
+          "index": 18,
+          "gt": "no",
+          "pred": "no",
+          "raw": "no",
+          "correct": true,
+          "latency_ms": 98.8
+        },
+        {
+          "index": 19,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 106.4
+        },
+        {
+          "index": 20,
+          "gt": "no",
+          "pred": "no",
+          "raw": "no",
+          "correct": true,
+          "latency_ms": 99.7
+        },
+        {
+          "index": 21,
+          "gt": "no",
+          "pred": "no",
+          "raw": "no",
+          "correct": true,
+          "latency_ms": 2483.6
+        },
+        {
+          "index": 22,
+          "gt": "maybe",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": false,
+          "latency_ms": 180.8
+        },
+        {
+          "index": 23,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": true,
+          "latency_ms": 131.6
+        },
+        {
+          "index": 24,
+          "gt": "no",
+          "pred": "no",
+          "raw": "no",
+          "correct": true,
+          "latency_ms": 148.8
+        },
+        {
+          "index": 25,
+          "gt": "maybe",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": false,
+          "latency_ms": 138.0
+        },
+        {
+          "index": 26,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": true,
+          "latency_ms": 126.7
+        },
+        {
+          "index": 27,
+          "gt": "no",
+          "pred": "no",
+          "raw": "no",
+          "correct": true,
+          "latency_ms": 139.8
+        },
+        {
+          "index": 28,
+          "gt": "maybe",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": false,
+          "latency_ms": 129.7
+        },
+        {
+          "index": 29,
+          "gt": "no",
+          "pred": "maybe",
+          "raw": "maybe",
+          "correct": false,
+          "latency_ms": 255.0
+        },
+        {
+          "index": 30,
+          "gt": "no",
+          "pred": "no",
+          "raw": "no",
+          "correct": true,
+          "latency_ms": 159.7
+        },
+        {
+          "index": 31,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": true,
+          "latency_ms": 218.2
+        },
+        {
+          "index": 32,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": true,
+          "latency_ms": 196.3
+        },
+        {
+          "index": 33,
+          "gt": "no",
+          "pred": "no",
+          "raw": "no",
+          "correct": true,
+          "latency_ms": 197.6
+        },
+        {
+          "index": 34,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": true,
+          "latency_ms": 217.9
+        },
+        {
+          "index": 35,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": true,
+          "latency_ms": 190.4
+        },
+        {
+          "index": 36,
+          "gt": "maybe",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": false,
+          "latency_ms": 138.7
+        },
+        {
+          "index": 37,
+          "gt": "no",
+          "pred": "no",
+          "raw": "no",
+          "correct": true,
+          "latency_ms": 165.7
+        },
+        {
+          "index": 38,
+          "gt": "maybe",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": false,
+          "latency_ms": 187.9
+        },
+        {
+          "index": 39,
+          "gt": "no",
+          "pred": "no",
+          "raw": "no",
+          "correct": true,
+          "latency_ms": 152.9
+        },
+        {
+          "index": 40,
+          "gt": "no",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": false,
+          "latency_ms": 172.9
+        },
+        {
+          "index": 41,
+          "gt": "no",
+          "pred": "no",
+          "raw": "no",
+          "correct": true,
+          "latency_ms": 151.6
+        },
+        {
+          "index": 42,
+          "gt": "no",
+          "pred": "no",
+          "raw": "no",
+          "correct": true,
+          "latency_ms": 207.3
+        },
+        {
+          "index": 43,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": true,
+          "latency_ms": 201.4
+        },
+        {
+          "index": 44,
+          "gt": "no",
+          "pred": "no",
+          "raw": "no",
+          "correct": true,
+          "latency_ms": 169.6
+        },
+        {
+          "index": 45,
+          "gt": "no",
+          "pred": "no",
+          "raw": "no",
+          "correct": true,
+          "latency_ms": 182.0
+        },
+        {
+          "index": 46,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": true,
+          "latency_ms": 127.3
+        },
+        {
+          "index": 47,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": true,
+          "latency_ms": 179.0
+        },
+        {
+          "index": 48,
+          "gt": "no",
+          "pred": "no",
+          "raw": "no",
+          "correct": true,
+          "latency_ms": 250.9
+        },
+        {
+          "index": 49,
+          "gt": "no",
+          "pred": "no",
+          "raw": "no",
+          "correct": true,
+          "latency_ms": 232.7
+        },
+        {
+          "index": 50,
+          "gt": "yes",
+          "pred": "yes",
+          "raw": "yes",
+          "correct": true,
+          "latency_ms": 132.0
+        }
+      ]
+    }
+  }
+}

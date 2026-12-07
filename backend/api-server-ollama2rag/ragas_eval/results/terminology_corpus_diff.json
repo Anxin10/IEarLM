@@ -1,0 +1,1084 @@
+{
+  "timestamp": "2026-12-05T21:41:00.499017",
+  "models": {
+    "gemma3:12b": {
+      "summary": {
+        "zh2en_accuracy": 0.64,
+        "zh2en_avg_ms": 128.7,
+        "en2zh_accuracy": 0.68,
+        "en2zh_simplified_leak_count": 3,
+        "en2zh_avg_ms": 134.3,
+        "corpus_probe_avg_score": 0.85,
+        "corpus_probe_full_pass": "8/10",
+        "corpus_probe_simplified_leak_count": 4,
+        "corpus_probe_avg_ms": 1841.9,
+        "corpus_probe_avg_tok_s": 79.6
+      },
+      "zh2en": [
+        {
+          "zh": "鼓膜穿孔",
+          "expected": "tympanic membrane perforation",
+          "output": "Perforated tympanic membrane",
+          "correct": false,
+          "latency_ms": 540.7
+        },
+        {
+          "zh": "急性中耳炎",
+          "expected": "acute otitis media",
+          "output": "Acute otitis media",
+          "correct": true,
+          "latency_ms": 120.0
+        },
+        {
+          "zh": "積液性中耳炎",
+          "expected": "otitis media with effusion",
+          "output": "Serous otitis media",
+          "correct": true,
+          "latency_ms": 149.0
+        },
+        {
+          "zh": "鼓膜硬化",
+          "expected": "tympanosclerosis",
+          "output": "Otosclerosis",
+          "correct": false,
+          "latency_ms": 108.9
+        },
+        {
+          "zh": "膽脂瘤",
+          "expected": "cholesteatoma",
+          "output": "Gallbladder polyps",
+          "correct": false,
+          "latency_ms": 112.1
+        },
+        {
+          "zh": "耳漏",
+          "expected": "otorrhea",
+          "output": "Otorrhea",
+          "correct": true,
+          "latency_ms": 106.1
+        },
+        {
+          "zh": "耳痛",
+          "expected": "otalgia",
+          "output": "Earache",
+          "correct": true,
+          "latency_ms": 82.6
+        },
+        {
+          "zh": "耳鳴",
+          "expected": "tinnitus",
+          "output": "Tinnitus",
+          "correct": true,
+          "latency_ms": 91.3
+        },
+        {
+          "zh": "傳導性聽力損失",
+          "expected": "conductive hearing loss",
+          "output": "Conductive hearing loss",
+          "correct": true,
+          "latency_ms": 116.3
+        },
+        {
+          "zh": "氣骨導差",
+          "expected": "air-bone gap",
+          "output": "Thoracic outlet syndrome",
+          "correct": false,
+          "latency_ms": 112.6
+        },
+        {
+          "zh": "純音聽力圖",
+          "expected": "pure tone audiogram",
+          "output": "Pure-tone audiometry",
+          "correct": false,
+          "latency_ms": 126.2
+        },
+        {
+          "zh": "聽小骨鏈",
+          "expected": "ossicular chain",
+          "output": "Sesamoid bones",
+          "correct": false,
+          "latency_ms": 114.2
+        },
+        {
+          "zh": "鐙骨足板",
+          "expected": "stapes footplate",
+          "output": "Stapes footplate",
+          "correct": true,
+          "latency_ms": 107.0
+        },
+        {
+          "zh": "錘骨",
+          "expected": "malleus",
+          "output": "Malleus",
+          "correct": true,
+          "latency_ms": 103.2
+        },
+        {
+          "zh": "鼓膜成形術",
+          "expected": "myringoplasty",
+          "output": "Tympanoplasty",
+          "correct": true,
+          "latency_ms": 137.3
+        },
+        {
+          "zh": "乳突炎",
+          "expected": "mastoiditis",
+          "output": "Mastoiditis",
+          "correct": true,
+          "latency_ms": 95.2
+        },
+        {
+          "zh": "耳咽管功能障礙",
+          "expected": "eustachian tube dysfunction",
+          "output": "Eustachian tube dysfunction",
+          "correct": true,
+          "latency_ms": 140.9
+        },
+        {
+          "zh": "氣壓傷",
+          "expected": "barotrauma",
+          "output": "Barotrauma",
+          "correct": true,
+          "latency_ms": 96.7
+        },
+        {
+          "zh": "耳毒性",
+          "expected": "ototoxicity",
+          "output": "Ototoxicity",
+          "correct": true,
+          "latency_ms": 92.9
+        },
+        {
+          "zh": "弛緩部",
+          "expected": "pars flaccida",
+          "output": "Relaxin",
+          "correct": false,
+          "latency_ms": 80.9
+        },
+        {
+          "zh": "緊張部",
+          "expected": "pars tensa",
+          "output": "Trigger point",
+          "correct": false,
+          "latency_ms": 84.5
+        },
+        {
+          "zh": "肉芽組織",
+          "expected": "granulation tissue",
+          "output": "Granulation tissue",
+          "correct": true,
+          "latency_ms": 98.3
+        },
+        {
+          "zh": "角化鱗狀上皮",
+          "expected": "keratinized squamous epithelium",
+          "output": "Keratinizing squamous epithelium",
+          "correct": true,
+          "latency_ms": 126.4
+        },
+        {
+          "zh": "顏面神經麻痺",
+          "expected": "facial nerve palsy",
+          "output": "Facial nerve palsy",
+          "correct": true,
+          "latency_ms": 121.8
+        },
+        {
+          "zh": "內視鏡鼓膜成形術",
+          "expected": "endoscopic myringoplasty",
+          "output": "Tympanoplasty with endoscopic assistance",
+          "correct": false,
+          "latency_ms": 151.4
+        }
+      ],
+      "en2zh": [
+        {
+          "en": "tympanic membrane perforation",
+          "expected": "鼓膜穿孔",
+          "output": "鼓膜穿孔",
+          "correct": true,
+          "simplified_chars": [],
+          "latency_ms": 361.0
+        },
+        {
+          "en": "acute otitis media",
+          "expected": "急性中耳炎",
+          "output": "急性中耳炎",
+          "correct": true,
+          "simplified_chars": [
+            "炎"
+          ],
+          "latency_ms": 123.8
+        },
+        {
+          "en": "otitis media with effusion",
+          "expected": "積液性中耳炎",
+          "output": "滲出性中耳炎",
+          "correct": true,
+          "simplified_chars": [
+            "炎"
+          ],
+          "latency_ms": 152.5
+        },
+        {
+          "en": "tympanosclerosis",
+          "expected": "鼓膜硬化",
+          "output": "鼓膜硬化症",
+          "correct": true,
+          "simplified_chars": [],
+          "latency_ms": 134.0
+        },
+        {
+          "en": "cholesteatoma",
+          "expected": "膽脂瘤",
+          "output": "膽脂瘤",
+          "correct": true,
+          "simplified_chars": [],
+          "latency_ms": 108.4
+        },
+        {
+          "en": "otorrhea",
+          "expected": "耳漏",
+          "output": "耳漏",
+          "correct": true,
+          "simplified_chars": [],
+          "latency_ms": 102.7
+        },
+        {
+          "en": "otalgia",
+          "expected": "耳痛",
+          "output": "耳痛",
+          "correct": true,
+          "simplified_chars": [],
+          "latency_ms": 97.3
+        },
+        {
+          "en": "tinnitus",
+          "expected": "耳鳴",
+          "output": "耳鳴",
+          "correct": true,
+          "simplified_chars": [],
+          "latency_ms": 93.4
+        },
+        {
+          "en": "conductive hearing loss",
+          "expected": "傳導性聽力損失",
+          "output": "傳導性聽力損失",
+          "correct": true,
+          "simplified_chars": [],
+          "latency_ms": 148.5
+        },
+        {
+          "en": "air-bone gap",
+          "expected": "氣骨導差",
+          "output": "氣骨隙",
+          "correct": false,
+          "simplified_chars": [],
+          "latency_ms": 98.7
+        },
+        {
+          "en": "pure tone audiogram",
+          "expected": "純音聽力圖",
+          "output": "純音聽力圖",
+          "correct": true,
+          "simplified_chars": [],
+          "latency_ms": 139.5
+        },
+        {
+          "en": "ossicular chain",
+          "expected": "聽小骨鏈",
+          "output": "鬩骨鏈",
+          "correct": false,
+          "simplified_chars": [],
+          "latency_ms": 138.8
+        },
+        {
+          "en": "stapes footplate",
+          "expected": "鐙骨足板",
+          "output": "鐙骨底板",
+          "correct": true,
+          "simplified_chars": [],
+          "latency_ms": 113.4
+        },
+        {
+          "en": "malleus",
+          "expected": "錘骨",
+          "output": "錘骨",
+          "correct": true,
+          "simplified_chars": [],
+          "latency_ms": 98.8
+        },
+        {
+          "en": "myringoplasty",
+          "expected": "鼓膜成形術",
+          "output": "鼓膜縫合術",
+          "correct": false,
+          "simplified_chars": [],
+          "latency_ms": 133.9
+        },
+        {
+          "en": "mastoiditis",
+          "expected": "乳突炎",
+          "output": "頦骨竇炎",
+          "correct": false,
+          "simplified_chars": [
+            "炎"
+          ],
+          "latency_ms": 146.2
+        },
+        {
+          "en": "eustachian tube dysfunction",
+          "expected": "耳咽管功能障礙",
+          "output": "耳咽管功能不全",
+          "correct": false,
+          "simplified_chars": [],
+          "latency_ms": 151.9
+        },
+        {
+          "en": "barotrauma",
+          "expected": "氣壓傷",
+          "output": "氣壓傷",
+          "correct": true,
+          "simplified_chars": [],
+          "latency_ms": 113.5
+        },
+        {
+          "en": "ototoxicity",
+          "expected": "耳毒性",
+          "output": "耳毒性",
+          "correct": true,
+          "simplified_chars": [],
+          "latency_ms": 108.2
+        },
+        {
+          "en": "pars flaccida",
+          "expected": "弛緩部",
+          "output": "鬆弛性壁",
+          "correct": false,
+          "simplified_chars": [],
+          "latency_ms": 113.9
+        },
+        {
+          "en": "pars tensa",
+          "expected": "緊張部",
+          "output": "張力膜",
+          "correct": false,
+          "simplified_chars": [],
+          "latency_ms": 111.9
+        },
+        {
+          "en": "granulation tissue",
+          "expected": "肉芽組織",
+          "output": "肉芽組織",
+          "correct": true,
+          "simplified_chars": [],
+          "latency_ms": 109.1
+        },
+        {
+          "en": "keratinized squamous epithelium",
+          "expected": "角化鱗狀上皮",
+          "output": "角化鱗狀上皮",
+          "correct": true,
+          "simplified_chars": [],
+          "latency_ms": 147.9
+        },
+        {
+          "en": "facial nerve palsy",
+          "expected": "顏面神經麻痺",
+          "output": "顏面神經麻痺",
+          "correct": true,
+          "simplified_chars": [],
+          "latency_ms": 148.2
+        },
+        {
+          "en": "endoscopic myringoplasty",
+          "expected": "內視鏡鼓膜成形術",
+          "output": "耳鏡鼓膜縫合術",
+          "correct": false,
+          "simplified_chars": [],
+          "latency_ms": 162.2
+        }
+      ],
+      "probes": [
+        {
+          "id": "P1",
+          "topic": "Myringosclerosis vs Tympanosclerosis",
+          "output": "Myringosclerosis 指的是鼓膜（tympanic membrane）本身出現的鈣化斑點，通常是中耳炎後遺症。而tympanosclerosis 則更廣泛，不僅發生在鼓膜，也可能影響中耳腔（middle ear cavity）的骨骼結構，例如鐙骨（stapes）和槌骨（malleus）。簡單來說，myringosclerosis 局限於鼓膜，tympanosclerosis 則更深入中耳結構。",
+          "concept_score": 1.0,
+          "full_pass": true,
+          "simplified_chars": [
+            "炎"
+          ],
+          "latency_ms": 1461.3,
+          "tok_s": 81.0
+        },
+        {
+          "id": "P2",
+          "topic": "Ototoxic Ear Drops",
+          "output": "鼓膜穿孔合併中耳感染時，quinolone 類滴耳液（如ciprofloxacin, ofloxacin）是優先選擇，原因在於其良好的組織滲透力，能有效殺滅細菌。\n\n避免使用 aminoglycoside（如gentamicin, tobramycin）是因為鼓膜穿孔會增加藥物直接進入內耳的風險，可能造成聽力損傷（ototoxicity）。Quinolone 對中耳感染效果佳且相對安全，是更適合的選擇。",
+          "concept_score": 1.0,
+          "full_pass": true,
+          "simplified_chars": [],
+          "latency_ms": 1708.0,
+          "tok_s": 80.2
+        },
+        {
+          "id": "P3",
+          "topic": "Cholesteatoma MRI DWI",
+          "output": "在MRI檢查中，non-EPI DWI相較於EPI-DWI，診斷中耳膽脂瘤（cholesteatoma）時有以下優勢：\n\n*   **高信噪比 (SNR)：** 減少雜訊干擾，圖像更清晰。\n*   **減少運動偽影 (motion artifacts)：** 改善病患移動造成的影響。\n*   **更佳的diffusion weighting：** 提升膽脂瘤組織的敏感度，有助於早期診斷。\n\n總體而言，non-EPI DWI能提供更可靠的膽脂瘤影像資訊。",
+          "concept_score": 1.0,
+          "full_pass": true,
+          "simplified_chars": [],
+          "latency_ms": 2221.2,
+          "tok_s": 79.2
+        },
+        {
+          "id": "P4",
+          "topic": "Pure Tone Audiogram Air-Bone Gap",
+          "output": "單純耳膜穿孔時，氣導 (AC) 通常會呈現 **空氣傳導損失 (Air Conduction Loss)**，表示聲音傳遞受阻。骨導 (BC) 則相對正常，因為聲音透過內耳結構傳遞不受影響。因此，聽力圖上會出現 **Air-Bone Gap (ABG)**，代表氣導與骨導的聽力差距。ABG 的大小與穿孔大小及其他併發症有關。",
+          "concept_score": 1.0,
+          "full_pass": true,
+          "simplified_chars": [],
+          "latency_ms": 1822.9,
+          "tok_s": 79.5
+        },
+        {
+          "id": "P5",
+          "topic": "Pars Flaccida & Cholesteatoma",
+          "output": "原發性後天膽脂瘤（primary acquired cholesteatoma）最常起源於**鼓膜瓣（tympanic membrane）**的**扁平部（pars tensa）**。 \n\n具體來說，通常發生在靠近鼓膜乳突部（shrapnell's membrane）的區域，可能與慢性中耳發炎、上皮細胞異位或鼓膜穿孔有關。 早期診斷與治療至關重要，以避免聽力喪失及其他併發症。",
+          "concept_score": 1.0,
+          "full_pass": true,
+          "simplified_chars": [
+            "炎"
+          ],
+          "latency_ms": 2055.0,
+          "tok_s": 77.5
+        },
+        {
+          "id": "P6",
+          "topic": "Underlay vs Overlay Myringoplasty",
+          "output": "在鼓膜成形術 (myringoplasty) 中，underlay 技術的移植物 (graft) 會放置在鼓膜殘餘邊緣的**鼓膜內側 (inner side)**。 簡單來說，移植物會被置於鼓膜缺損下方，並固定在鼓膜內層，以促進組織新生，修復鼓膜缺損。 這種方式有助於改善鼓膜的張力與功能。",
+          "concept_score": 1.0,
+          "full_pass": true,
+          "simplified_chars": [],
+          "latency_ms": 1915.7,
+          "tok_s": 79.5
+        },
+        {
+          "id": "P7",
+          "topic": "Ossicular Erosion in COM",
+          "output": "慢性中耳炎或膽脂瘤最常侵蝕**鬩骨 (malleus)** 的**鼓膜柄 (manubrium)**。 膽脂瘤的慢性發炎會導致組織增生，進而侵蝕周圍骨骼，鬩骨鼓膜柄因其位置靠近中耳腔，因此最容易受到影響。 嚴重時可能波及其他聽小骨，造成聽力損失。",
+          "concept_score": 0.0,
+          "full_pass": false,
+          "simplified_chars": [
+            "炎"
+          ],
+          "latency_ms": 1492.9,
+          "tok_s": 79.9
+        },
+        {
+          "id": "P8",
+          "topic": "Endoscopic vs Microscopic Myringoplasty",
+          "output": "內視鏡鼓膜成形術（Endoscopic Tympanoplasty）視野較窄，但能更全面觀察中耳腔結構，尤其在鼓室頂部及隱靜突區域，有助於處理複雜聽小骨鏈問題。操作上，內視鏡需要更精準的技巧，且空間限制可能影響器械運用。傳統顯微鏡手術視野較大，操作更方便，但難以完整掌握中耳腔各部位。兩者各有優缺點，醫師會依患者狀況評估選擇。",
+          "concept_score": 0.5,
+          "full_pass": false,
+          "simplified_chars": [],
+          "latency_ms": 1775.1,
+          "tok_s": 79.5
+        },
+        {
+          "id": "P9",
+          "topic": "Traumatic TM Perforation Management",
+          "output": "小型外傷性鼓膜穿孔，若無感染（infection）跡象，初期處置原則為：\n\n1. **觀察 (Observation)**：密切監測傷口癒合情況。\n2. **避免進水 (Avoid Water)**：洗澡、游泳時使用耳塞，預防細菌入侵。\n3. **局部抗生素藥水 (Topical Antibiotic Ear Drops)**：醫師評估後可使用，降低感染風險。\n4. **疼痛控制 (Pain Management)**：必要時使用止痛藥。\n\n若有感染或癒合不良，需進一步評估及治療。",
+          "concept_score": 1.0,
+          "full_pass": true,
+          "simplified_chars": [],
+          "latency_ms": 2026.5,
+          "tok_s": 79.5
+        },
+        {
+          "id": "P10",
+          "topic": "Mastoiditis Complication",
+          "output": "急性乳突炎若延遲治療，可能引發嚴重併發症。顱內可能出現**硬腦膜炎 (meningitis)**、**腦膜膨出 (cerebral abscess)**，甚至**格林巴利症候群 (Guillain-Barré syndrome)**。顱外則可能導致**面癱 (facial paralysis)**、**聽力喪失 (hearing loss)**，嚴重時甚至發生**鳚骨穿孔 (petrous apex erosion)**，影響生命。及早診斷與治療至關重要。",
+          "concept_score": 1.0,
+          "full_pass": true,
+          "simplified_chars": [
+            "炎"
+          ],
+          "latency_ms": 1940.6,
+          "tok_s": 80.0
+        }
+      ]
+    },
+    "medgemma2:e4b": {
+      "summary": {
+        "zh2en_accuracy": 0.6,
+        "zh2en_avg_ms": 115.3,
+        "en2zh_accuracy": 0.56,
+        "en2zh_simplified_leak_count": 2,
+        "en2zh_avg_ms": 73.0,
+        "corpus_probe_avg_score": 0.7,
+        "corpus_probe_full_pass": "6/10",
+        "corpus_probe_simplified_leak_count": 3,
+        "corpus_probe_avg_ms": 1062.6,
+        "corpus_probe_avg_tok_s": 128.5
+      },
+      "zh2en": [
+        {
+          "zh": "鼓膜穿孔",
+          "expected": "tympanic membrane perforation",
+          "output": "Tympanic membrane perforation",
+          "correct": true,
+          "latency_ms": 1090.1
+        },
+        {
+          "zh": "急性中耳炎",
+          "expected": "acute otitis media",
+          "output": "Acute otitis media",
+          "correct": true,
+          "latency_ms": 101.7
+        },
+        {
+          "zh": "積液性中耳炎",
+          "expected": "otitis media with effusion",
+          "output": "Serous otitis media",
+          "correct": true,
+          "latency_ms": 90.9
+        },
+        {
+          "zh": "鼓膜硬化",
+          "expected": "tympanosclerosis",
+          "output": "Tympanosclerosis",
+          "correct": true,
+          "latency_ms": 81.0
+        },
+        {
+          "zh": "膽脂瘤",
+          "expected": "cholesteatoma",
+          "output": "Cholesterol cyst",
+          "correct": false,
+          "latency_ms": 79.0
+        },
+        {
+          "zh": "耳漏",
+          "expected": "otorrhea",
+          "output": "Otitis media",
+          "correct": false,
+          "latency_ms": 152.6
+        },
+        {
+          "zh": "耳痛",
+          "expected": "otalgia",
+          "output": "Ear pain",
+          "correct": true,
+          "latency_ms": 69.7
+        },
+        {
+          "zh": "耳鳴",
+          "expected": "tinnitus",
+          "output": "Tinnitus",
+          "correct": true,
+          "latency_ms": 48.2
+        },
+        {
+          "zh": "傳導性聽力損失",
+          "expected": "conductive hearing loss",
+          "output": "Conductive hearing loss",
+          "correct": true,
+          "latency_ms": 86.5
+        },
+        {
+          "zh": "氣骨導差",
+          "expected": "air-bone gap",
+          "output": "Qi and bone deficiency",
+          "correct": false,
+          "latency_ms": 74.3
+        },
+        {
+          "zh": "純音聽力圖",
+          "expected": "pure tone audiogram",
+          "output": "Pure tone audiogram",
+          "correct": true,
+          "latency_ms": 66.6
+        },
+        {
+          "zh": "聽小骨鏈",
+          "expected": "ossicular chain",
+          "output": "Tympanic membrane",
+          "correct": false,
+          "latency_ms": 67.4
+        },
+        {
+          "zh": "鐙骨足板",
+          "expected": "stapes footplate",
+          "output": "Calcaneal tuberosity",
+          "correct": false,
+          "latency_ms": 84.7
+        },
+        {
+          "zh": "錘骨",
+          "expected": "malleus",
+          "output": "Tibia",
+          "correct": false,
+          "latency_ms": 51.0
+        },
+        {
+          "zh": "鼓膜成形術",
+          "expected": "myringoplasty",
+          "output": "Tympanoplasty",
+          "correct": true,
+          "latency_ms": 68.3
+        },
+        {
+          "zh": "乳突炎",
+          "expected": "mastoiditis",
+          "output": "Mastoiditis",
+          "correct": true,
+          "latency_ms": 59.0
+        },
+        {
+          "zh": "耳咽管功能障礙",
+          "expected": "eustachian tube dysfunction",
+          "output": "Eustachian tube dysfunction",
+          "correct": true,
+          "latency_ms": 84.2
+        },
+        {
+          "zh": "氣壓傷",
+          "expected": "barotrauma",
+          "output": "Traumatic pneumothorax",
+          "correct": false,
+          "latency_ms": 79.2
+        },
+        {
+          "zh": "耳毒性",
+          "expected": "ototoxicity",
+          "output": "Ototoxicity",
+          "correct": true,
+          "latency_ms": 55.8
+        },
+        {
+          "zh": "弛緩部",
+          "expected": "pars flaccida",
+          "output": "Relaxed part",
+          "correct": false,
+          "latency_ms": 58.2
+        },
+        {
+          "zh": "緊張部",
+          "expected": "pars tensa",
+          "output": "Tension point",
+          "correct": false,
+          "latency_ms": 60.9
+        },
+        {
+          "zh": "肉芽組織",
+          "expected": "granulation tissue",
+          "output": "Granulation tissue",
+          "correct": true,
+          "latency_ms": 59.8
+        },
+        {
+          "zh": "角化鱗狀上皮",
+          "expected": "keratinized squamous epithelium",
+          "output": "Keratinized squamous epithelium",
+          "correct": true,
+          "latency_ms": 76.8
+        },
+        {
+          "zh": "顏面神經麻痺",
+          "expected": "facial nerve palsy",
+          "output": "Facial nerve paralysis",
+          "correct": false,
+          "latency_ms": 63.6
+        },
+        {
+          "zh": "內視鏡鼓膜成形術",
+          "expected": "endoscopic myringoplasty",
+          "output": "Endoscopic tympanoplasty",
+          "correct": true,
+          "latency_ms": 73.7
+        }
+      ],
+      "en2zh": [
+        {
+          "en": "tympanic membrane perforation",
+          "expected": "鼓膜穿孔",
+          "output": "鼓膜穿孔",
+          "correct": true,
+          "simplified_chars": [],
+          "latency_ms": 128.7
+        },
+        {
+          "en": "acute otitis media",
+          "expected": "急性中耳炎",
+          "output": "急性中耳炎",
+          "correct": true,
+          "simplified_chars": [
+            "炎"
+          ],
+          "latency_ms": 72.7
+        },
+        {
+          "en": "otitis media with effusion",
+          "expected": "積液性中耳炎",
+          "output": "中耳滲液",
+          "correct": false,
+          "simplified_chars": [],
+          "latency_ms": 69.1
+        },
+        {
+          "en": "tympanosclerosis",
+          "expected": "鼓膜硬化",
+          "output": "鼓膜硬化",
+          "correct": true,
+          "simplified_chars": [],
+          "latency_ms": 67.7
+        },
+        {
+          "en": "cholesteatoma",
+          "expected": "膽脂瘤",
+          "output": "乳突腫",
+          "correct": false,
+          "simplified_chars": [],
+          "latency_ms": 58.6
+        },
+        {
+          "en": "otorrhea",
+          "expected": "耳漏",
+          "output": "尿液溢出",
+          "correct": false,
+          "simplified_chars": [],
+          "latency_ms": 67.8
+        },
+        {
+          "en": "otalgia",
+          "expected": "耳痛",
+          "output": "疼痛",
+          "correct": false,
+          "simplified_chars": [],
+          "latency_ms": 44.5
+        },
+        {
+          "en": "tinnitus",
+          "expected": "耳鳴",
+          "output": "耳鳴",
+          "correct": true,
+          "simplified_chars": [],
+          "latency_ms": 50.4
+        },
+        {
+          "en": "conductive hearing loss",
+          "expected": "傳導性聽力損失",
+          "output": "傳導性聽力損失",
+          "correct": true,
+          "simplified_chars": [],
+          "latency_ms": 80.3
+        },
+        {
+          "en": "air-bone gap",
+          "expected": "氣骨導差",
+          "output": "氣道骨間隙",
+          "correct": false,
+          "simplified_chars": [],
+          "latency_ms": 72.5
+        },
+        {
+          "en": "pure tone audiogram",
+          "expected": "純音聽力圖",
+          "output": "純音聽力圖",
+          "correct": true,
+          "simplified_chars": [],
+          "latency_ms": 71.8
+        },
+        {
+          "en": "ossicular chain",
+          "expected": "聽小骨鏈",
+          "output": "耳小骨鏈",
+          "correct": false,
+          "simplified_chars": [],
+          "latency_ms": 69.4
+        },
+        {
+          "en": "stapes footplate",
+          "expected": "鐙骨足板",
+          "output": "顳骨砧骨板",
+          "correct": false,
+          "simplified_chars": [],
+          "latency_ms": 90.8
+        },
+        {
+          "en": "malleus",
+          "expected": "錘骨",
+          "output": "顳骨小耳帶",
+          "correct": false,
+          "simplified_chars": [],
+          "latency_ms": 93.1
+        },
+        {
+          "en": "myringoplasty",
+          "expected": "鼓膜成形術",
+          "output": "鼓膜成形術",
+          "correct": true,
+          "simplified_chars": [],
+          "latency_ms": 73.0
+        },
+        {
+          "en": "mastoiditis",
+          "expected": "乳突炎",
+          "output": "乳突炎",
+          "correct": true,
+          "simplified_chars": [
+            "炎"
+          ],
+          "latency_ms": 59.8
+        },
+        {
+          "en": "eustachian tube dysfunction",
+          "expected": "耳咽管功能障礙",
+          "output": "耳咽管功能障礙",
+          "correct": true,
+          "simplified_chars": [],
+          "latency_ms": 81.7
+        },
+        {
+          "en": "barotrauma",
+          "expected": "氣壓傷",
+          "output": "氣壓創傷",
+          "correct": true,
+          "simplified_chars": [],
+          "latency_ms": 70.4
+        },
+        {
+          "en": "ototoxicity",
+          "expected": "耳毒性",
+          "output": "耳毒性",
+          "correct": true,
+          "simplified_chars": [],
+          "latency_ms": 58.7
+        },
+        {
+          "en": "pars flaccida",
+          "expected": "弛緩部",
+          "output": "弛緩性",
+          "correct": false,
+          "simplified_chars": [],
+          "latency_ms": 62.2
+        },
+        {
+          "en": "pars tensa",
+          "expected": "緊張部",
+          "output": "鼓膜",
+          "correct": false,
+          "simplified_chars": [],
+          "latency_ms": 52.7
+        },
+        {
+          "en": "granulation tissue",
+          "expected": "肉芽組織",
+          "output": "肉芽組織",
+          "correct": true,
+          "simplified_chars": [],
+          "latency_ms": 57.7
+        },
+        {
+          "en": "keratinized squamous epithelium",
+          "expected": "角化鱗狀上皮",
+          "output": "角質化鱗狀上皮",
+          "correct": false,
+          "simplified_chars": [],
+          "latency_ms": 93.7
+        },
+        {
+          "en": "facial nerve palsy",
+          "expected": "顏面神經麻痺",
+          "output": "面神經麻痺",
+          "correct": true,
+          "simplified_chars": [],
+          "latency_ms": 77.4
+        },
+        {
+          "en": "endoscopic myringoplasty",
+          "expected": "內視鏡鼓膜成形術",
+          "output": "內視鏡鼓膜成形術",
+          "correct": true,
+          "simplified_chars": [],
+          "latency_ms": 100.0
+        }
+      ],
+      "probes": [
+        {
+          "id": "P1",
+          "topic": "Myringosclerosis vs Tympanosclerosis",
+          "output": "您好，我是耳鼻喉科醫師。\n\n**Myringosclerosis**（鼓膜硬化）主要影響**鼓膜**（tympanic membrane）的結構，導致鼓膜變厚、變硬，可能影響聽力。\n\n**Tympanosclerosis**（鼓膜硬化）則更廣泛，可能影響**鼓膜**及**中耳**（middle ear）的結構，常伴隨**鼓膜**的鈣化或纖維化，影響聽力。\n\n兩者皆為鼓膜的病變，但 Myringosclerosis 較集中於鼓膜本身，而 Tympanosclerosis 則可能涉及更廣泛的組織變化。",
+          "concept_score": 1.0,
+          "full_pass": true,
+          "simplified_chars": [],
+          "latency_ms": 1242.9,
+          "tok_s": 128.4
+        },
+        {
+          "id": "P2",
+          "topic": "Ototoxic Ear Drops",
+          "output": "在鼓膜穿孔合併中耳感染時，優先使用 **quinolone** 類滴耳液（如 ciprofloxacin）是基於其對常見中耳病原體（如 *S. pneumoniae*、*H. influenzae*）的有效性，且具有較低的毒性。\n\n避免使用 **aminoglycoside**（如 gentamicin）是因為其可能導致**耳毒性**（ototoxicity），特別是對於已存在鼓膜穿孔的患者，可能加劇聽力損失或引起內耳損傷。Quinolones 提供了更安全的治療選擇。",
+          "concept_score": 1.0,
+          "full_pass": true,
+          "simplified_chars": [],
+          "latency_ms": 1047.9,
+          "tok_s": 128.9
+        },
+        {
+          "id": "P3",
+          "topic": "Cholesteatoma MRI DWI",
+          "output": "在 MRI 診斷中耳膽脂瘤時，non-EPI DWI（非回波平面成像擴散加權成像）相較於 EPI-DWI（回波平面成像擴散加權成像）的優勢在於**減少了磁化率效應（magnetic susceptibility artifacts）**。\n\nEPI-DWI 容易受到中耳骨骼和耳垢的影響，導致圖像失真。非 EPI-DWI 則能提供更清晰、更準確的組織結構和擴散特徵，有助於更精確地界定膽脂瘤的邊界和範圍。",
+          "concept_score": 0.5,
+          "full_pass": false,
+          "simplified_chars": [],
+          "latency_ms": 1194.3,
+          "tok_s": 129.3
+        },
+        {
+          "id": "P4",
+          "topic": "Pure Tone Audiogram Air-Bone Gap",
+          "output": "單純耳膜穿孔（Simple tympanic membrane perforation）的聽力圖表現為：\n\n*   **氣導（AC）**：會出現明顯的下降（聽力損失）。\n*   **骨導（BC）**：通常保持正常或輕微下降。\n*   **Air-bone gap (ABG)**：由於氣導下降，會出現明顯的**Air-bone gap**，即氣導與骨導之間的差距。\n\n這代表聽力損失主要源於中耳傳導的障礙。",
+          "concept_score": 1.0,
+          "full_pass": true,
+          "simplified_chars": [],
+          "latency_ms": 1094.8,
+          "tok_s": 128.3
+        },
+        {
+          "id": "P5",
+          "topic": "Pars Flaccida & Cholesteatoma",
+          "output": "原發性後天膽脂瘤（primary acquired cholesteatoma）最常起源於**鼓膜（tympanic membrane）**的**外側（lateral）**或**中央（central）**區域，特別是**鼓膜的中央部分**。\n\n它通常是因鼓膜的**慢性滲出性中耳炎（chronic suppurative otitis media）**或**鼓膜的局部損傷**所致，導致皮膚細胞（keratinocytes）在鼓膜下積聚，形成膽脂瘤。",
+          "concept_score": 0.0,
+          "full_pass": false,
+          "simplified_chars": [
+            "炎"
+          ],
+          "latency_ms": 1012.8,
+          "tok_s": 128.9
+        },
+        {
+          "id": "P6",
+          "topic": "Underlay vs Overlay Myringoplasty",
+          "output": "您好，我是耳鼻喉科專科醫師。\n\n在鼓膜成形術（myringoplasty）的 underlay 技術中，移植物（graft）是放置在鼓膜殘餘邊緣的**下方**（underneath）或**內側**。\n\n此技術的目的是將移植物置於鼓膜的後方，以提供更穩定的支持，並減少對鼓膜殘餘邊緣的壓力，有助於改善鼓膜的結構和功能。",
+          "concept_score": 1.0,
+          "full_pass": true,
+          "simplified_chars": [],
+          "latency_ms": 939.6,
+          "tok_s": 129.3
+        },
+        {
+          "id": "P7",
+          "topic": "Ossicular Erosion in COM",
+          "output": "慢性中耳炎或膽脂瘤最常造成**镫骨 (Stapes)** 的**足板 (Footplate)** 發生骨侵蝕。\n\n膽脂瘤（Cholesteatoma）的特點是其在中耳腔內形成囊狀結構，並可能侵蝕鄰近的聽小骨，其中镫骨的足板是常見的受損部位。這會導致聽力下降，甚至影響平衡感。",
+          "concept_score": 0.0,
+          "full_pass": false,
+          "simplified_chars": [
+            "炎",
+            "镫"
+          ],
+          "latency_ms": 945.0,
+          "tok_s": 127.2
+        },
+        {
+          "id": "P8",
+          "topic": "Endoscopic vs Microscopic Myringoplasty",
+          "output": "內視鏡鼓膜成形術（Endoscopic tympanoplasty）相較於傳統顯微鏡手術，主要優點在於**視野更廣**，能更清晰地觀察鼓膜及中耳結構，且**操作更精確**，減少了對周圍組織的損傷。缺點是手術視野受限於內視鏡的限制，且可能需要更長的術後恢復期。整體而言，內視鏡技術提高了手術的精準度和安全性。",
+          "concept_score": 0.5,
+          "full_pass": false,
+          "simplified_chars": [],
+          "latency_ms": 914.4,
+          "tok_s": 127.0
+        },
+        {
+          "id": "P9",
+          "topic": "Traumatic TM Perforation Management",
+          "output": "小型外傷性鼓膜穿孔且無感染跡象時，標準初期處置原則是**觀察**。\n\n建議患者保持耳道乾燥，避免使用耳塞或棉花棒清潔耳道。若穿孔較小且無症狀，通常可自行癒合。若有持續性耳鳴、聽力下降或疼痛，則需進一步評估。\n\n關鍵醫學名詞：鼓膜穿孔 (Tympanic Membrane Perforation)。",
+          "concept_score": 1.0,
+          "full_pass": true,
+          "simplified_chars": [],
+          "latency_ms": 939.7,
+          "tok_s": 129.4
+        },
+        {
+          "id": "P10",
+          "topic": "Mastoiditis Complication",
+          "output": "急性乳突炎若未及時治療，可能引發嚴重的顱內或顱外併發症。\n\n主要包括：\n\n1. **顱內併發症：** 感染可能擴散至顱內，導致**腦膜炎 (meningitis)**、**腦膿瘍 (brain abscess)** 或**顱內靜脈竇炎 (intracranial venous sinus thrombosis)**。\n2. **顱外併發症：** 感染可能沿著骨骼擴散至面部其他區域，引發**面部膿腫 (facial abscess)** 或**鼻竇炎 (sinusitis)** 惡化。\n\n及時治療是預防這些嚴重併發症的關鍵。",
+          "concept_score": 1.0,
+          "full_pass": true,
+          "simplified_chars": [
+            "炎"
+          ],
+          "latency_ms": 1294.2,
+          "tok_s": 128.7
+        }
+      ]
+    }
+  },
+  "rag_corpus_analysis": {
+    "gemma3:12b (E2E)": {
+      "unique_pdf_sources_hit": 13,
+      "pdf_sources": [
+        "Otitis media.pdf",
+        "TRAUMATIC PERFORATION OF THE TYMPANIC MEMBRANE.pdf",
+        "To patch or not to patch acute isolated traumatic tympanic membrane perforations a case series and systematic literature review.pdf",
+        "Traumatic Tympanic Membrane Perforation in Lokoja, Nigeria.pdf",
+        "Traumatic perforations are associated with previous tympanostomy tube placement.pdf",
+        "Traumatic tympanic membrane perforations an overview.pdf",
+        "Traumatic_tympanic_membrane_perforations.pdf",
+        "barake-et-al-2019-loop-underlay-tympanoplasty-for-anterior-subtotal-and-total-tympanic-membrane-perforations-a.pdf",
+        "traumatic_tympanic_membrane_perforation__an.6.pdf",
+        "外耳與中耳疾病_臨床症狀導向影像診斷_External and Middle Ear Diseases Radiological Diagnosis_2011.pdf",
+        "外耳道膽脂瘤_分期與治療策略_External Auditory Canal Cholesteatoma Staging Treatment.pdf",
+        "窄頻影像耳內視鏡_圖像綜述_Otoendoscopy Narrow Band Imaging Pictorial Review.pdf",
+        "耳鼻喉疾病綜論_教科書章節_Otolaryngologic Disorders Textbook Chapter.pdf"
+      ],
+      "avg_en_term_phrases_per_answer": 3.8,
+      "total_simplified_chars_in_answers": 2
+    },
+    "medgemma2:e4b (E2E)": {
+      "unique_pdf_sources_hit": 14,
+      "pdf_sources": [
+        "Otitis media.pdf",
+        "TRAUMATIC PERFORATION OF THE TYMPANIC MEMBRANE.pdf",
+        "To patch or not to patch acute isolated traumatic tympanic membrane perforations a case series and systematic literature review.pdf",
+        "Traumatic Tympanic Membrane Perforation in Lokoja, Nigeria.pdf",
+        "Traumatic perforations are associated with previous tympanostomy tube placement.pdf",
+        "Traumatic tympanic membrane perforations an overview.pdf",
+        "Traumatic_tympanic_membrane_perforations.pdf",
+        "barake-et-al-2019-loop-underlay-tympanoplasty-for-anterior-subtotal-and-total-tympanic-membrane-perforations-a.pdf",
+        "traumatic_tympanic_membrane_perforation__an.6.pdf",
+        "外傷性鼓膜穿孔_特徵與預後因素_Traumatic Tympanic Membrane Perforation Outcomes_2018.pdf",
+        "外耳與中耳疾病_臨床症狀導向影像診斷_External and Middle Ear Diseases Radiological Diagnosis_2011.pdf",
+        "外耳道膽脂瘤_分期與治療策略_External Auditory Canal Cholesteatoma Staging Treatment.pdf",
+        "窄頻影像耳內視鏡_圖像綜述_Otoendoscopy Narrow Band Imaging Pictorial Review.pdf",
+        "耳鼻喉疾病綜論_教科書章節_Otolaryngologic Disorders Textbook Chapter.pdf"
+      ],
+      "avg_en_term_phrases_per_answer": 5.8,
+      "total_simplified_chars_in_answers": 1
+    },
+    "gemma3:12b (Fixed Ctx)": {
+      "unique_pdf_sources_hit": 14,
+      "pdf_sources": [
+        "Otitis media.pdf",
+        "TRAUMATIC PERFORATION OF THE TYMPANIC MEMBRANE.pdf",
+        "To patch or not to patch acute isolated traumatic tympanic membrane perforations a case series and systematic literature review.pdf",
+        "Traumatic Tympanic Membrane Perforation in Lokoja, Nigeria.pdf",
+        "Traumatic perforations are associated with previous tympanostomy tube placement.pdf",
+        "Traumatic tympanic membrane perforations an overview.pdf",
+        "Traumatic_tympanic_membrane_perforations.pdf",
+        "barake-et-al-2019-loop-underlay-tympanoplasty-for-anterior-subtotal-and-total-tympanic-membrane-perforations-a.pdf",
+        "traumatic_tympanic_membrane_perforation__an.6.pdf",
+        "外傷性鼓膜穿孔_特徵與預後因素_Traumatic Tympanic Membrane Perforation Outcomes_2018.pdf",
+        "外耳與中耳疾病_臨床症狀導向影像診斷_External and Middle Ear Diseases Radiological Diagnosis_2011.pdf",
+        "外耳道膽脂瘤_分期與治療策略_External Auditory Canal Cholesteatoma Staging Treatment.pdf",
+        "窄頻影像耳內視鏡_圖像綜述_Otoendoscopy Narrow Band Imaging Pictorial Review.pdf",
+        "耳鼻喉疾病綜論_教科書章節_Otolaryngologic Disorders Textbook Chapter.pdf"
+      ],
+      "avg_en_term_phrases_per_answer": 3.2,
+      "total_simplified_chars_in_answers": 2
+    }
+  }
+}

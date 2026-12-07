@@ -1,0 +1,177 @@
+{
+  "collection": "knowledge_base_unreviewed",
+  "review_status": "pending_physician_review",
+  "total_papers": 24,
+  "total_chunks": 282,
+  "qdrant_points": 282,
+  "papers": [
+    {
+      "pmid": "38286491",
+      "disease_zh": "耳膜破洞",
+      "content_scope": "pmc_fulltext",
+      "chunks": 6,
+      "file": "PMID_38286491_Traumatic_tympanic_membrane_perforations.txt"
+    },
+    {
+      "pmid": "32491810",
+      "disease_zh": "耳膜破洞",
+      "content_scope": "pubmed_abstract",
+      "chunks": 10,
+      "file": "PMID_32491810_Tympanic_Membrane_Perforation.txt"
+    },
+    {
+      "pmid": "22032447",
+      "disease_zh": "耳膜破洞",
+      "content_scope": "pubmed_abstract",
+      "chunks": 7,
+      "file": "PMID_22032447_A_prospective_study_evaluating_spontaneous_healing.txt"
+    },
+    {
+      "pmid": "34817658",
+      "disease_zh": "耳膜破洞",
+      "content_scope": "pubmed_abstract",
+      "chunks": 4,
+      "file": "PMID_34817658_To_patch_or_not_to_patch_acute_isolated_traumatic_.txt"
+    },
+    {
+      "pmid": "23449038",
+      "disease_zh": "萎縮性疤痕",
+      "content_scope": "pubmed_abstract",
+      "chunks": 2,
+      "file": "PMID_23449038_Atropic_tympanic_membrane_and_hearing_assessment.txt"
+    },
+    {
+      "pmid": "7091539",
+      "disease_zh": "萎縮性疤痕",
+      "content_scope": "pubmed_abstract",
+      "chunks": 4,
+      "file": "PMID_7091539_Assessment_of_tympanometry_abnormalities_of_the_ty.txt"
+    },
+    {
+      "pmid": "16151352",
+      "disease_zh": "萎縮性疤痕",
+      "content_scope": "pubmed_abstract",
+      "chunks": 3,
+      "file": "PMID_16151352_Natural_course_of_tympanic_membrane_pathology_rela.txt"
+    },
+    {
+      "pmid": "18483716",
+      "disease_zh": "耳膜硬化",
+      "content_scope": "pubmed_abstract",
+      "chunks": 3,
+      "file": "PMID_18483716_Treatment_of_tympanosclerosis.txt"
+    },
+    {
+      "pmid": "38297857",
+      "disease_zh": "耳膜硬化",
+      "content_scope": "pubmed_abstract",
+      "chunks": 3,
+      "file": "PMID_38297857_Advances_in_research_on_treatment_of_tympanosclero.txt"
+    },
+    {
+      "pmid": "36742543",
+      "disease_zh": "耳膜硬化",
+      "content_scope": "pubmed_abstract",
+      "chunks": 4,
+      "file": "PMID_36742543_Monograph_on_Tympanosclerosis_Clinico_Pathological.txt"
+    },
+    {
+      "pmid": "26672233",
+      "disease_zh": "耳膜硬化",
+      "content_scope": "pubmed_abstract",
+      "chunks": 3,
+      "file": "PMID_26672233_Clinical_analysis_of_tympanosclerosis_characterist.txt"
+    },
+    {
+      "pmid": "35138954",
+      "disease_zh": "中耳通氣管",
+      "content_scope": "pubmed_abstract",
+      "chunks": 15,
+      "file": "PMID_35138954_Clinical_Practice_Guideline_Tympanostomy_Tubes_in_.txt"
+    },
+    {
+      "pmid": "35138977",
+      "disease_zh": "中耳通氣管",
+      "content_scope": "pubmed_abstract",
+      "chunks": 3,
+      "file": "PMID_35138977_Plain_Language_Summary_Tympanostomy_Ear_Tubes_in_C.txt"
+    },
+    {
+      "pmid": "40579482",
+      "disease_zh": "中耳通氣管",
+      "content_scope": "pubmed_abstract",
+      "chunks": 4,
+      "file": "PMID_40579482_Postoperative_management_of_pediatric_tympanostomy.txt"
+    },
+    {
+      "pmid": "24552319",
+      "disease_zh": "中耳通氣管",
+      "content_scope": "pubmed_abstract",
+      "chunks": 6,
+      "file": "PMID_24552319_A_trial_of_treatment_for_acute_otorrhea_in_childre.txt"
+    },
+    {
+      "pmid": "26832942",
+      "disease_zh": "中耳積水",
+      "content_scope": "pubmed_abstract",
+      "chunks": 11,
+      "file": "PMID_26832942_Clinical_Practice_Guideline_Otitis_Media_with_Effu.txt"
+    },
+    {
+      "pmid": "37945047",
+      "disease_zh": "中耳積水",
+      "content_scope": "metadata_only",
+      "chunks": 1,
+      "file": "PMID_37945047_Otitis_media_with_effusion_in_under_12s_summary_of.txt"
+    },
+    {
+      "pmid": "36577619",
+      "disease_zh": "中耳積水",
+      "content_scope": "pubmed_abstract",
+      "chunks": 4,
+      "file": "PMID_36577619_Clinical_practice_guidelines_for_the_diagnosis_and.txt"
+    },
+    {
+      "pmid": "23404463",
+      "disease_zh": "中耳積水",
+      "content_scope": "pmc_fulltext",
+      "chunks": 18,
+      "file": "PMID_23404463_Is_nasopharyngoscopy_necessary_in_adult_onset_otit.txt"
+    },
+    {
+      "pmid": "40130583",
+      "disease_zh": "中耳積水",
+      "content_scope": "pubmed_abstract",
+      "chunks": 3,
+      "file": "PMID_40130583_Management_of_otitis_media_with_effusion_in_adults.txt"
+    },
+    {
+      "pmid": "33689022",
+      "disease_zh": "耳膜內縮",
+      "content_scope": "pmc_fulltext",
+      "chunks": 105,
+      "file": "PMID_33689022_Management_of_tympanic_membrane_retractions_a_syst.txt"
+    },
+    {
+      "pmid": "32890292",
+      "disease_zh": "耳膜內縮",
+      "content_scope": "pmc_fulltext",
+      "chunks": 57,
+      "file": "PMID_32890292_The_Natural_Course_of_Tympanic_Membrane_Retraction.txt"
+    },
+    {
+      "pmid": "37517812",
+      "disease_zh": "耳膜內縮",
+      "content_scope": "pubmed_abstract",
+      "chunks": 3,
+      "file": "PMID_37517812_A_narrative_review_of_the_management_of_pars_flacc.txt"
+    },
+    {
+      "pmid": "42614034",
+      "disease_zh": "耳膜內縮",
+      "content_scope": "pubmed_abstract",
+      "chunks": 3,
+      "file": "PMID_42614034_Contemporary_management_of_tympanic_membrane_retra.txt"
+    }
+  ]
+}

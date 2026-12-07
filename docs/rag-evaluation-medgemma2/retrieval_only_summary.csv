@@ -1,0 +1,5 @@
+﻿metric,gemma3_12b,medgemma2_e4b,delta,direction
+context_precision,0.8078,0.85,0.0422,higher
+context_recall,0.8833,0.95,0.0667,higher
+avg_dense_score,0.8157,0.8156,-0.0001,higher
+avg_retrieval_translate_ms,4475.2,604.2,-3871.0,lower

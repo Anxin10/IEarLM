@@ -55,3 +55,25 @@ report_data/
 output_reports/
 saved_reports/
 kb_storage/
+
+# AntiCrow ローカルデータ
+.anticrow/
+.agent/
+graphify-out/
+
+# 大型封存檔與安裝檔（避免超過 GitHub 100MB 限制）
+*.exe
+*.rar
+*.zip
+*.tar.gz
+.codex-*
+
+# 本機暫存 diff 與除錯輸出
+diff_*.txt
+show_*.txt
+git_log_full.txt
+remaining_changes.txt
+structure.txt
+ag-stop-probe.json
+debug_*.txt
+error_log.txt

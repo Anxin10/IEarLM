@@ -1,0 +1,397 @@
+{
+  "summary": {
+    "COVERED_IN_TOP5": 15,
+    "RETRIEVAL_GAP": 30,
+    "CORPUS_GAP": 6
+  },
+  "total": 51,
+  "questions": [
+    {
+      "question_id": "Q1",
+      "question": "耳膜破洞（tympanic membrane perforation）患者常見的臨床症狀為何？在耳鏡檢查下可能出現哪些不同樣態？",
+      "key_points": [
+        {
+          "key_point": "耳鳴",
+          "status": "COVERED_IN_TOP5",
+          "main_source": "Traumatic tympanic membrane perforations an overview.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 耳膜破洞 | PMID:32491810 | Tympanic Membrane Perforation"
+        },
+        {
+          "key_point": "聽力下降",
+          "status": "CORPUS_GAP",
+          "main_source": null,
+          "in_unreviewed_kb": false,
+          "unreviewed_source": null
+        },
+        {
+          "key_point": "耳痛",
+          "status": "CORPUS_GAP",
+          "main_source": null,
+          "in_unreviewed_kb": false,
+          "unreviewed_source": null
+        },
+        {
+          "key_point": "耳漏或耳出液",
+          "status": "CORPUS_GAP",
+          "main_source": null,
+          "in_unreviewed_kb": false,
+          "unreviewed_source": null
+        },
+        {
+          "key_point": "部分患者無明顯症狀",
+          "status": "CORPUS_GAP",
+          "main_source": null,
+          "in_unreviewed_kb": false,
+          "unreviewed_source": null
+        },
+        {
+          "key_point": "急性中耳炎穿孔：鼓膜紅腫、不規則破口、滲出液",
+          "status": "RETRIEVAL_GAP",
+          "main_source": "New Approaches and Technologies to Improve Accuracy of Acute Otitis Media Diagnosis.pdf",
+          "in_unreviewed_kb": false,
+          "unreviewed_source": null
+        },
+        {
+          "key_point": "外傷性穿孔：邊緣較規則、發炎反應較少",
+          "status": "CORPUS_GAP",
+          "main_source": null,
+          "in_unreviewed_kb": false,
+          "unreviewed_source": null
+        },
+        {
+          "key_point": "慢性中耳炎：持續性穿孔、反覆耳漏",
+          "status": "CORPUS_GAP",
+          "main_source": null,
+          "in_unreviewed_kb": false,
+          "unreviewed_source": null
+        },
+        {
+          "key_point": "鼓膜硬化：白色鈣化斑塊",
+          "status": "RETRIEVAL_GAP",
+          "main_source": "顳骨與中耳發炎性疾病影像_鑑別診斷與併發症_Imaging Temporal Bone Middle Ear Inflammatory Diseases Pictorial Review.pdf",
+          "in_unreviewed_kb": false,
+          "unreviewed_source": null
+        }
+      ]
+    },
+    {
+      "question_id": "Q2",
+      "question": "耳膜破洞如何影響聲音傳導？在純音聽力圖（pure tone audiogram）上通常會呈現什麼特徵？",
+      "key_points": [
+        {
+          "key_point": "耳膜將聲波傳至中耳聽小骨",
+          "status": "RETRIEVAL_GAP",
+          "main_source": "To patch or not to patch acute isolated traumatic tympanic membrane perforations a case series and systematic literature review.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 萎縮性疤痕 | PMID:7091539 | Assessment of tympanometry abnormalities of the tympanic mem"
+        },
+        {
+          "key_point": "穿孔導致聲波傳遞效率下降",
+          "status": "RETRIEVAL_GAP",
+          "main_source": "To patch or not to patch acute isolated traumatic tympanic membrane perforations a case series and systematic literature review.pdf",
+          "in_unreviewed_kb": false,
+          "unreviewed_source": null
+        },
+        {
+          "key_point": "造成傳導性聽力損失",
+          "status": "RETRIEVAL_GAP",
+          "main_source": "Traumatic_tympanic_membrane_perforations.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 耳膜破洞 | PMID:32491810 | Tympanic Membrane Perforation"
+        },
+        {
+          "key_point": "氣導閾值下降",
+          "status": "RETRIEVAL_GAP",
+          "main_source": "Management of tympanic membrane retractions a systematic review.pdf",
+          "in_unreviewed_kb": false,
+          "unreviewed_source": null
+        },
+        {
+          "key_point": "骨導閾值正常",
+          "status": "RETRIEVAL_GAP",
+          "main_source": "耳鼻喉疾病綜論_教科書章節_Otolaryngologic Disorders Textbook Chapter.pdf",
+          "in_unreviewed_kb": false,
+          "unreviewed_source": null
+        },
+        {
+          "key_point": "出現 air-bone gap",
+          "status": "RETRIEVAL_GAP",
+          "main_source": "Tympanoplasty in children.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 耳膜內縮 | PMID:32890292 | The Natural Course of Tympanic Membrane Retractions in the P"
+        },
+        {
+          "key_point": "低頻 air-bone gap 較明顯",
+          "status": "RETRIEVAL_GAP",
+          "main_source": "中耳手術解剖與病理_Surgical Anatomy and Pathology of Middle Ear.pdf",
+          "in_unreviewed_kb": false,
+          "unreviewed_source": null
+        },
+        {
+          "key_point": "穿孔越大聽損越明顯",
+          "status": "RETRIEVAL_GAP",
+          "main_source": "TRAUMATIC PERFORATION OF THE TYMPANIC MEMBRANE.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 耳膜破洞 | PMID:22032447 | A prospective study evaluating spontaneous healing of aetiol"
+        }
+      ]
+    },
+    {
+      "question_id": "Q3",
+      "question": "若病人出現急性鼓膜穿孔，最可能的診斷為何？常見原因有哪些？在急性期應如何處置與衛教？",
+      "key_points": [
+        {
+          "key_point": "診斷：急性鼓膜穿孔",
+          "status": "COVERED_IN_TOP5",
+          "main_source": "TRAUMATIC PERFORATION OF THE TYMPANIC MEMBRANE.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 耳膜破洞 | PMID:22032447 | A prospective study evaluating spontaneous healing of aetiol"
+        },
+        {
+          "key_point": "急性中耳炎造成鼓膜破裂",
+          "status": "COVERED_IN_TOP5",
+          "main_source": "窄頻影像耳內視鏡_圖像綜述_Otoendoscopy Narrow Band Imaging Pictorial Review.pdf",
+          "in_unreviewed_kb": false,
+          "unreviewed_source": null
+        },
+        {
+          "key_point": "外傷（挖耳、異物、外力撞擊）",
+          "status": "COVERED_IN_TOP5",
+          "main_source": "TRAUMATIC PERFORATION OF THE TYMPANIC MEMBRANE.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 耳膜破洞 | PMID:22032447 | A prospective study evaluating spontaneous healing of aetiol"
+        },
+        {
+          "key_point": "壓力傷（飛行、潛水）",
+          "status": "COVERED_IN_TOP5",
+          "main_source": "窄頻影像耳內視鏡_圖像綜述_Otoendoscopy Narrow Band Imaging Pictorial Review.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 耳膜內縮 | PMID:33689022 | Management of tympanic membrane retractions: a systematic re"
+        },
+        {
+          "key_point": "疼痛控制",
+          "status": "RETRIEVAL_GAP",
+          "main_source": "Otitis media.pdf",
+          "in_unreviewed_kb": false,
+          "unreviewed_source": null
+        },
+        {
+          "key_point": "保持耳道乾燥避免進水",
+          "status": "RETRIEVAL_GAP",
+          "main_source": "Tympanoplasty in children.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 中耳通氣管 | PMID:35138954 | Clinical Practice Guideline: Tympanostomy Tubes in Children "
+        },
+        {
+          "key_point": "避免用力擤鼻",
+          "status": "RETRIEVAL_GAP",
+          "main_source": "Management_of_tympanic_membrane_retractionsa_systematic_review.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 耳膜內縮 | PMID:33689022 | Management of tympanic membrane retractions: a systematic re"
+        },
+        {
+          "key_point": "避免氣壓劇烈變化",
+          "status": "COVERED_IN_TOP5",
+          "main_source": "窄頻影像耳內視鏡_圖像綜述_Otoendoscopy Narrow Band Imaging Pictorial Review.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 耳膜內縮 | PMID:33689022 | Management of tympanic membrane retractions: a systematic re"
+        },
+        {
+          "key_point": "非耳毒性滴耳藥（quinolone）",
+          "status": "RETRIEVAL_GAP",
+          "main_source": "tsilis-et-al-2013-chronic-otitis-media-in-children.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 耳膜破洞 | PMID:38286491 | Traumatic tympanic membrane perforations."
+        },
+        {
+          "key_point": "避免 aminoglycoside",
+          "status": "RETRIEVAL_GAP",
+          "main_source": "耳毒性與聽覺功能監測_藥物開發系統性回顧_Ototoxicity Auditory Monitoring Drug Development Systematic Review.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 耳膜破洞 | PMID:32491810 | Tympanic Membrane Perforation"
+        },
+        {
+          "key_point": "小型穿孔可自行癒合",
+          "status": "COVERED_IN_TOP5",
+          "main_source": "窄頻影像耳內視鏡_圖像綜述_Otoendoscopy Narrow Band Imaging Pictorial Review.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 耳膜破洞 | PMID:22032447 | A prospective study evaluating spontaneous healing of aetiol"
+        },
+        {
+          "key_point": "必要時轉介耳鼻喉科",
+          "status": "COVERED_IN_TOP5",
+          "main_source": "TRAUMATIC PERFORATION OF THE TYMPANIC MEMBRANE.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 中耳通氣管 | PMID:40579482 | Postoperative management of pediatric tympanostomy tubes: a "
+        }
+      ]
+    },
+    {
+      "question_id": "Q4",
+      "question": "慢性耳膜穿孔若長期未治療可能產生哪些併發症？臨床上應如何監測與預防？",
+      "key_points": [
+        {
+          "key_point": "反覆耳漏與中耳感染",
+          "status": "RETRIEVAL_GAP",
+          "main_source": "Eosinophilic otitis media; state-of-the-art diagnosis and treatment.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 中耳積水 | PMID:40130583 | Management of otitis media with effusion in adults."
+        },
+        {
+          "key_point": "持續性傳導性聽力損失",
+          "status": "RETRIEVAL_GAP",
+          "main_source": "Traumatic_tympanic_membrane_perforations.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 耳膜破洞 | PMID:32491810 | Tympanic Membrane Perforation"
+        },
+        {
+          "key_point": "膽脂瘤形成",
+          "status": "COVERED_IN_TOP5",
+          "main_source": "Otitis Media Rapid Evidence Review.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 耳膜內縮 | PMID:33689022 | Management of tympanic membrane retractions: a systematic re"
+        },
+        {
+          "key_point": "膽脂瘤侵犯中耳與乳突氣房",
+          "status": "RETRIEVAL_GAP",
+          "main_source": "tsilis-et-al-2013-chronic-otitis-media-in-children.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 耳膜破洞 | PMID:32491810 | Tympanic Membrane Perforation"
+        },
+        {
+          "key_point": "骨侵蝕",
+          "status": "RETRIEVAL_GAP",
+          "main_source": "外耳與中耳疾病_臨床症狀導向影像診斷_External and Middle Ear Diseases Radiological Diagnosis_2011.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 耳膜內縮 | PMID:33689022 | Management of tympanic membrane retractions: a systematic re"
+        },
+        {
+          "key_point": "可能影響面神經",
+          "status": "RETRIEVAL_GAP",
+          "main_source": "tsilis-et-al-2013-chronic-otitis-media-in-children.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 耳膜破洞 | PMID:32491810 | Tympanic Membrane Perforation"
+        },
+        {
+          "key_point": "定期耳鏡檢查",
+          "status": "RETRIEVAL_GAP",
+          "main_source": "tsilis-et-al-2013-chronic-otitis-media-in-children.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 中耳通氣管 | PMID:40579482 | Postoperative management of pediatric tympanostomy tubes: a "
+        },
+        {
+          "key_point": "定期聽力檢查",
+          "status": "RETRIEVAL_GAP",
+          "main_source": "TRAUMATIC PERFORATION OF THE TYMPANIC MEMBRANE.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 耳膜內縮 | PMID:32890292 | The Natural Course of Tympanic Membrane Retractions in the P"
+        },
+        {
+          "key_point": "保持耳道乾燥",
+          "status": "RETRIEVAL_GAP",
+          "main_source": "Tympanoplasty in children.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 耳膜破洞 | PMID:32491810 | Tympanic Membrane Perforation"
+        },
+        {
+          "key_point": "及早治療感染",
+          "status": "RETRIEVAL_GAP",
+          "main_source": "顳骨與中耳發炎性疾病影像_鑑別診斷與併發症_Imaging Temporal Bone Middle Ear Inflammatory Diseases Pictorial Review.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 中耳通氣管 | PMID:35138954 | Clinical Practice Guideline: Tympanostomy Tubes in Children "
+        },
+        {
+          "key_point": "鼓膜修補手術（tympanoplasty）",
+          "status": "COVERED_IN_TOP5",
+          "main_source": "窄頻影像耳內視鏡_圖像綜述_Otoendoscopy Narrow Band Imaging Pictorial Review.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 耳膜內縮 | PMID:33689022 | Management of tympanic membrane retractions: a systematic re"
+        }
+      ]
+    },
+    {
+      "question_id": "Q5",
+      "question": "一名患者洗澡時耳朵進水後立即出現耳鳴與聽力下降，耳鏡檢查發現鼓膜前下象限小穿孔且周圍無明顯紅腫。最可能診斷為何？急性期應如何處置與衛教？",
+      "key_points": [
+        {
+          "key_point": "外傷性鼓膜穿孔",
+          "status": "COVERED_IN_TOP5",
+          "main_source": "TRAUMATIC PERFORATION OF THE TYMPANIC MEMBRANE.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 耳膜破洞 | PMID:22032447 | A prospective study evaluating spontaneous healing of aetiol"
+        },
+        {
+          "key_point": "保持耳道乾燥",
+          "status": "RETRIEVAL_GAP",
+          "main_source": "Tympanoplasty in children.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 耳膜破洞 | PMID:32491810 | Tympanic Membrane Perforation"
+        },
+        {
+          "key_point": "避免進水",
+          "status": "RETRIEVAL_GAP",
+          "main_source": "Traumatic_tympanic_membrane_perforations.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 中耳通氣管 | PMID:35138954 | Clinical Practice Guideline: Tympanostomy Tubes in Children "
+        },
+        {
+          "key_point": "避免挖耳",
+          "status": "COVERED_IN_TOP5",
+          "main_source": "耳毒性與聽覺功能監測_藥物開發系統性回顧_Ototoxicity Auditory Monitoring Drug Development Systematic Review.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 耳膜破洞 | PMID:38286491 | Traumatic tympanic membrane perforations."
+        },
+        {
+          "key_point": "避免用力擤鼻",
+          "status": "COVERED_IN_TOP5",
+          "main_source": "Traumatic Tympanic Membrane Perforation in Lokoja, Nigeria.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 耳膜內縮 | PMID:33689022 | Management of tympanic membrane retractions: a systematic re"
+        },
+        {
+          "key_point": "避免游泳或潛水",
+          "status": "RETRIEVAL_GAP",
+          "main_source": "Traumatic_tympanic_membrane_perforations.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 中耳通氣管 | PMID:35138954 | Clinical Practice Guideline: Tympanostomy Tubes in Children "
+        },
+        {
+          "key_point": "無感染跡象可先觀察",
+          "status": "COVERED_IN_TOP5",
+          "main_source": "Traumatic tympanic membrane perforations an overview.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 耳膜內縮 | PMID:33689022 | Management of tympanic membrane retractions: a systematic re"
+        },
+        {
+          "key_point": "小型穿孔可自行癒合",
+          "status": "RETRIEVAL_GAP",
+          "main_source": "TCRM-139631-management-of-traumatic-tympanic-membrane-perforation---a-co_072417.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 耳膜破洞 | PMID:22032447 | A prospective study evaluating spontaneous healing of aetiol"
+        },
+        {
+          "key_point": "非耳毒性滴耳藥",
+          "status": "RETRIEVAL_GAP",
+          "main_source": "tsilis-et-al-2013-chronic-otitis-media-in-children.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 耳膜破洞 | PMID:38286491 | Traumatic tympanic membrane perforations."
+        },
+        {
+          "key_point": "耳鼻喉科追蹤",
+          "status": "COVERED_IN_TOP5",
+          "main_source": "TRAUMATIC PERFORATION OF THE TYMPANIC MEMBRANE.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 中耳通氣管 | PMID:40579482 | Postoperative management of pediatric tympanostomy tubes: a "
+        },
+        {
+          "key_point": "聽力檢查",
+          "status": "RETRIEVAL_GAP",
+          "main_source": "TRAUMATIC PERFORATION OF THE TYMPANIC MEMBRANE.pdf",
+          "in_unreviewed_kb": true,
+          "unreviewed_source": "[待醫師審查] 耳膜內縮 | PMID:32890292 | The Natural Course of Tympanic Membrane Retractions in the P"
+        }
+      ]
+    }
+  ]
+}

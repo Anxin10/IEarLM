@@ -1,0 +1,8 @@
+﻿metric,direction,mean_from_questions,archived_rounded_mean,sample_count
+llm_context_precision_with_reference,higher,0.8133333333050278,0.8133,5
+context_recall,higher,0.9333333333333332,0.9333,5
+faithfulness,higher,0.6940909090909091,0.6941,5
+answer_relevancy,higher,0.4980216921970241,0.498,5
+factual_correctness(mode=f1),higher,0.42800000000000005,0.428,5
+context_entity_recall,higher,0.0,0.0,5
+noise_sensitivity(mode=relevant),lower,0.4359090909090909,0.4359,5

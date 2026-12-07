@@ -1,0 +1,439 @@
+{
+  "status": "success",
+  "timestamp": "2026-12-06T08:59:13.372321",
+  "elapsed_seconds": 1803.0,
+  "mode": "all",
+  "num_samples": 5,
+  "num_metrics": 7,
+  "eval_top_k": 5,
+  "llm_model": "gemma3:12b",
+  "generator_llm_model": "gemma3:12b",
+  "eval_llm_model": "gemma3:12b",
+  "embed_model": "nomic-embed-text",
+  "has_ground_truth": true,
+  "reranker_enabled": false,
+  "reranker_model": null,
+  "qdrant_duplicate_diagnostics": {
+    "error": "name 'RERANKER_MODEL_NAME' is not defined",
+    "rebuild_recommended": true
+  },
+  "comparison_hygiene": {
+    "rebuild_before_eval_recommended": true,
+    "recommended_command": "python backend/api-server-ollama2rag/batch_ingest.py --rebuild",
+    "reason": "Use a clean Qdrant collection before version-to-version eval comparisons to avoid incremental-ingest contamination.",
+    "duplicate_source_chunk_groups_detected": 0,
+    "duplicate_source_chunk_instances_detected": 0,
+    "rebuild_strongly_recommended": false
+  },
+  "scores": {
+    "faithfulness": 0.4896,
+    "answer_relevancy": 0.5044,
+    "noise_sensitivity(mode=relevant)": 0.1823,
+    "llm_context_precision_with_reference": 0.8033,
+    "context_recall": 0.9,
+    "context_entity_recall": 0.0,
+    "factual_correctness(mode=f1)": 0.544
+  },
+  "per_question": [
+    {
+      "user_input": "耳膜破洞（tympanic membrane perforation）患者常見的臨床症狀為何？在耳鏡檢查下可能出現哪些不同樣態？",
+      "retrieved_contexts": [
+        "Tympanic membrane perforation\nTympanic membrane perforations are commonly associated \nwith infections (acute otitis media—AOM, chronic otitis \nmedia—COM), external trauma, or barotrauma; often, they \nheal spontaneously but sometimes tympanoplasty type I \n(myringoplasty) is required to restore the correct anatomi-\ncal continuity [13]. We registered the pictures of 30 cases \nof unilateral tympanic perforation, 12 having an acute onset \nand 18 of long-standing origin.",
+        "ARTICLE SUMMARY\n1. Why is this topic important?\nTraumatic perforation of the tympanic membrane\n(TPTM) is often encountered in primary otolaryngologyclinics or in the emergency department.2. What does this study attempt to show?\nThis study attempts to analyze the trauma mechanisms,\npatient demographics, perforation characteristics, andclinical outcomes of patients with TPTM.\n3. What are the key ﬁndings?",
+        "Intraoperative perforation of the tympanic \nmembrane may be seen in some patients, which may be caused by \nthe direct destruction of the lesion or ischemia of the tympanic \nmembrane caused by compression of the lesion. Intraoperatively, \nthe diameter of the surgical suction tube tip can be  used to \nestimate the size of the perforation.",
+        "[⚠️ 待醫師審查文獻 | 耳膜破洞 | PMID:38286491] ## Perforations may be diagnosed on otoscopy findings alone\nAdditionally, absence of tympanic membrane mobility on pneumatic otoscopy or conductive hearing loss on tuning fork examination (tuning fork pressed on forehead heard more loudly in the affected ear) can help establish the diagnosis.",
+        "[⚠️ 待醫師審查文獻 | 耳膜破洞 | PMID:32491810] Tympanic membrane perforation (TMP) refers to a rupture that disrupts this separation, creating a direct communication between the external and middle ear. Loss of membrane integrity impairs normal vibratory function and may cause conductive hearing loss. The predominant cause of TMP is acute or chronic otitis media, with acute infection likely producing ischemic changes secondary to altered middle ear pressure."
+      ],
+      "response": "耳膜破洞 (tympanic membrane perforation) 患者常見臨床症狀為傳導性聽力損失 (conductive hearing loss)。\n\n**耳鏡檢查 (otoscopy) 下不同樣態：**\n\n*   **急性中耳炎 (acute otitis media) 引起的鼓膜穿孔 (tympanic membrane perforation):** 鼓膜可能紅腫、有液體滲出，穿孔位置不固定。\n*   **慢性中耳炎 (chronic otitis media) 引起的鼓膜穿孔:** 鼓膜可能出現慢性發炎跡象，穿孔位置常在鼓膜上方或後方，可能伴隨膽脂瘤。\n*   **外傷性鼓膜穿孔 (traumatic tympanic membrane perforation):** 穿孔位置與受傷原因相關，例如外力撞擊常造成中央穿孔。\n*   **氣壓傷 (barotrauma):** 鼓膜可能出現水腫或出血，穿孔位置不固定。\n\n此答覆為生成式AI回答不是醫生。",
+      "reference": "耳膜穿孔常見症狀包括耳鳴、聽力下降、耳痛（尤其急性期）、耳漏或耳出液。有些患者可能沒有明顯症狀，僅在耳鏡檢查時發現。耳鏡下樣態依病因不同而異：急性中耳炎造成的穿孔常伴隨鼓膜紅腫與不規則破口並可能有滲出液；外傷性穿孔通常邊緣較規則且周圍發炎反應較少；慢性中耳炎可見持續性穿孔並伴隨反覆耳漏；鼓膜硬化可能可見白色鈣化斑塊並與慢性發炎或穿孔共存。",
+      "faithfulness": 0.13333333333333333,
+      "answer_relevancy": 0.7355223447497669,
+      "noise_sensitivity(mode=relevant)": 0.06666666666666667,
+      "llm_context_precision_with_reference": 0.8874999999778125,
+      "context_recall": 1.0,
+      "context_entity_recall": 0.0,
+      "factual_correctness(mode=f1)": 0.34,
+      "context_records": [
+        {
+          "text": "Tympanic membrane perforation\nTympanic membrane perforations are commonly associated \nwith infections (acute otitis media—AOM, chronic otitis \nmedia—COM), external trauma, or barotrauma; often, they \nheal spontaneously but sometimes tympanoplasty type I \n(myringoplasty) is required to restore the correct anatomi-\ncal continuity [13]. We registered the pictures of 30 cases \nof unilateral tympanic perforation, 12 having an acute onset \nand 18 of long-standing origin.",
+          "source": "窄頻影像耳內視鏡_圖像綜述_Otoendoscopy Narrow Band Imaging Pictorial Review.pdf",
+          "chunk_id": "fd5ae8a3b869a5a11e8e4f575ae2d05904d4680e",
+          "point_id": "45b4be06-4d5a-4f43-af75-9ed4ac2b9a03",
+          "dense_score": 0.8430344,
+          "rerank_score": null
+        },
+        {
+          "text": "ARTICLE SUMMARY\n1. Why is this topic important?\nTraumatic perforation of the tympanic membrane\n(TPTM) is often encountered in primary otolaryngologyclinics or in the emergency department.2. What does this study attempt to show?\nThis study attempts to analyze the trauma mechanisms,\npatient demographics, perforation characteristics, andclinical outcomes of patients with TPTM.\n3. What are the key ﬁndings?",
+          "source": "TRAUMATIC PERFORATION OF THE TYMPANIC MEMBRANE.pdf",
+          "chunk_id": "4eb9c60ac13f9449db278c8c63c86ae6a49fc1c9",
+          "point_id": "6696555f-e5ef-4535-b946-88fe868eb35b",
+          "dense_score": 0.84298253,
+          "rerank_score": null
+        },
+        {
+          "text": "Intraoperative perforation of the tympanic \nmembrane may be seen in some patients, which may be caused by \nthe direct destruction of the lesion or ischemia of the tympanic \nmembrane caused by compression of the lesion. Intraoperatively, \nthe diameter of the surgical suction tube tip can be  used to \nestimate the size of the perforation.",
+          "source": "外耳道膽脂瘤_分期與治療策略_External Auditory Canal Cholesteatoma Staging Treatment.pdf",
+          "chunk_id": "ab7a4f1a7016b9b90814e1c4a01cb4e0b277d5ea",
+          "point_id": "b0fe574e-331a-41b9-8219-7a6478902c7c",
+          "dense_score": 0.8367512,
+          "rerank_score": null
+        },
+        {
+          "text": "[⚠️ 待醫師審查文獻 | 耳膜破洞 | PMID:38286491] ## Perforations may be diagnosed on otoscopy findings alone\nAdditionally, absence of tympanic membrane mobility on pneumatic otoscopy or conductive hearing loss on tuning fork examination (tuning fork pressed on forehead heard more loudly in the affected ear) can help establish the diagnosis.",
+          "source": "knowledge_base_unreviewed",
+          "chunk_id": null,
+          "point_id": null,
+          "dense_score": null,
+          "rerank_score": null
+        },
+        {
+          "text": "[⚠️ 待醫師審查文獻 | 耳膜破洞 | PMID:32491810] Tympanic membrane perforation (TMP) refers to a rupture that disrupts this separation, creating a direct communication between the external and middle ear. Loss of membrane integrity impairs normal vibratory function and may cause conductive hearing loss. The predominant cause of TMP is acute or chronic otitis media, with acute infection likely producing ischemic changes secondary to altered middle ear pressure.",
+          "source": "knowledge_base_unreviewed",
+          "chunk_id": null,
+          "point_id": null,
+          "dense_score": null,
+          "rerank_score": null
+        }
+      ],
+      "sources": [
+        "窄頻影像耳內視鏡_圖像綜述_Otoendoscopy Narrow Band Imaging Pictorial Review.pdf",
+        "TRAUMATIC PERFORATION OF THE TYMPANIC MEMBRANE.pdf",
+        "外耳道膽脂瘤_分期與治療策略_External Auditory Canal Cholesteatoma Staging Treatment.pdf",
+        "knowledge_base_unreviewed",
+        "knowledge_base_unreviewed"
+      ],
+      "chunk_ids": [
+        "fd5ae8a3b869a5a11e8e4f575ae2d05904d4680e",
+        "4eb9c60ac13f9449db278c8c63c86ae6a49fc1c9",
+        "ab7a4f1a7016b9b90814e1c4a01cb4e0b277d5ea",
+        null,
+        null
+      ],
+      "reranker_enabled": false,
+      "reranker_model": "jinaai/jina-reranker-v2-base-multilingual",
+      "retrieval_time_ms": 1449,
+      "generation_time_ms": 6410,
+      "collected_at": "2026-12-05T23:57:16.930168"
+    },
+    {
+      "user_input": "耳膜破洞如何影響聲音傳導？在純音聽力圖（pure tone audiogram）上通常會呈現什麼特徵？",
+      "retrieved_contexts": [
+        "Intraoperative perforation of the tympanic \nmembrane may be seen in some patients, which may be caused by \nthe direct destruction of the lesion or ischemia of the tympanic \nmembrane caused by compression of the lesion. Intraoperatively, \nthe diameter of the surgical suction tube tip can be  used to \nestimate the size of the perforation.",
+        "Keywords:\nHearing loss, pure-tone audiometery, fat myringoplasty, traumatic tympanic membrane\nperforation\nEgypt J Otolaryngol 32:187–190\n1012-5574\nIntroduction\nThe tympanic membrane (TM) is an important\ncomponent of sound conduction, as its vibratory\ncharacteristic is necessary for sound transmission inhuman beings [1]. Trauma patients consume morehealthcare resources compared with heart and cancer\npatients combined.",
+        "Keywords Tympanic membrane · Traumatic perforations · Spontaneous healing · Patch technique\nIntroduction\nThe tympanic membrane (TM) is highly sensitive to sudden \natmospheric pressure changes, and perforation may occur \neven when the transmural pressure difference is as low as \n35 kilopascal [1 , 2]. As a result, traumatic TM perforation is \nfrequently encountered in clinical practice. The most com-\nmon etiologies are blunt, penetrating, and barotraumas [3 ,",
+        "[⚠️ 待醫師審查文獻 | 耳膜破洞 | PMID:32491810] Tympanic membrane perforation (TMP) refers to a rupture that disrupts this separation, creating a direct communication between the external and middle ear. Loss of membrane integrity impairs normal vibratory function and may cause conductive hearing loss. The predominant cause of TMP is acute or chronic otitis media, with acute infection likely producing ischemic changes secondary to altered middle ear pressure.",
+        "[⚠️ 待醫師審查文獻 | 耳膜破洞 | PMID:38286491] ## Ear canal instrumentation, foreign bodies, and slap or blast injuries are common causes of traumatic tympanic membrane perforations\nTympanic membrane perforations (TMPs) typically present as sudden otalgia, hearing loss and bloody otorrhea in the context of a causative mechanism. Ear canal instrumentation accounts for approximately 60% of ear-related injuries (most commonly from cotton-tipped applicators).1 Diving or water sports are also well-recognized causes."
+      ],
+      "response": "耳膜破洞（tympanic membrane perforation）會造成聲音傳導受阻，因為鼓膜的震動功能受損。\n\n在純音聽力圖（pure tone audiogram）上，通常會呈現**傳導性聽力損失（conductive hearing loss）**的現象，即低頻聲音的聽力下降較明顯。圖形上會顯示空氣傳導閾值（air conduction）比骨傳導閾值（bone conduction）高。\n\n此答覆為生成式AI回答不是醫生。",
+      "reference": "耳膜是將聲波由外耳傳至中耳聽小骨的重要結構。當耳膜穿孔時，聲波傳遞效率下降並改變中耳聲學特性，因此造成傳導性聽力損失。純音聽力圖常見氣導閾值下降，而骨導閾值多維持正常，因此出現 air-bone gap。通常低頻的 air-bone gap 較為明顯，穿孔越大時低頻傳導性聽力損失也可能越明顯。",
+      "faithfulness": 0.42857142857142855,
+      "answer_relevancy": 0.5485090485091296,
+      "noise_sensitivity(mode=relevant)": 0.0,
+      "llm_context_precision_with_reference": 0.5333333333155555,
+      "context_recall": 0.5,
+      "context_entity_recall": 0.0,
+      "factual_correctness(mode=f1)": 0.67,
+      "context_records": [
+        {
+          "text": "Intraoperative perforation of the tympanic \nmembrane may be seen in some patients, which may be caused by \nthe direct destruction of the lesion or ischemia of the tympanic \nmembrane caused by compression of the lesion. Intraoperatively, \nthe diameter of the surgical suction tube tip can be  used to \nestimate the size of the perforation.",
+          "source": "外耳道膽脂瘤_分期與治療策略_External Auditory Canal Cholesteatoma Staging Treatment.pdf",
+          "chunk_id": "ab7a4f1a7016b9b90814e1c4a01cb4e0b277d5ea",
+          "point_id": "b0fe574e-331a-41b9-8219-7a6478902c7c",
+          "dense_score": 0.8098777,
+          "rerank_score": null
+        },
+        {
+          "text": "Keywords:\nHearing loss, pure-tone audiometery, fat myringoplasty, traumatic tympanic membrane\nperforation\nEgypt J Otolaryngol 32:187–190\n1012-5574\nIntroduction\nThe tympanic membrane (TM) is an important\ncomponent of sound conduction, as its vibratory\ncharacteristic is necessary for sound transmission inhuman beings [1]. Trauma patients consume morehealthcare resources compared with heart and cancer\npatients combined.",
+          "source": "Traumatic tympanic membrane perforations an overview.pdf",
+          "chunk_id": "1f38abdd9a958fed982c45c3d7354c7cea1b0cc5",
+          "point_id": "b5bcedb4-f542-43dc-b243-c094fd0789dc",
+          "dense_score": 0.8016837,
+          "rerank_score": null
+        },
+        {
+          "text": "Keywords Tympanic membrane · Traumatic perforations · Spontaneous healing · Patch technique\nIntroduction\nThe tympanic membrane (TM) is highly sensitive to sudden \natmospheric pressure changes, and perforation may occur \neven when the transmural pressure difference is as low as \n35 kilopascal [1 , 2]. As a result, traumatic TM perforation is \nfrequently encountered in clinical practice. The most com-\nmon etiologies are blunt, penetrating, and barotraumas [3 ,",
+          "source": "To patch or not to patch acute isolated traumatic tympanic membrane perforations a case series and systematic literature review.pdf",
+          "chunk_id": "24c3a3c2f840f937539507284546e6addfa47dc9",
+          "point_id": "6233438e-a85c-4dbf-b583-de47a4903312",
+          "dense_score": 0.79738724,
+          "rerank_score": null
+        },
+        {
+          "text": "[⚠️ 待醫師審查文獻 | 耳膜破洞 | PMID:32491810] Tympanic membrane perforation (TMP) refers to a rupture that disrupts this separation, creating a direct communication between the external and middle ear. Loss of membrane integrity impairs normal vibratory function and may cause conductive hearing loss. The predominant cause of TMP is acute or chronic otitis media, with acute infection likely producing ischemic changes secondary to altered middle ear pressure.",
+          "source": "knowledge_base_unreviewed",
+          "chunk_id": null,
+          "point_id": null,
+          "dense_score": null,
+          "rerank_score": null
+        },
+        {
+          "text": "[⚠️ 待醫師審查文獻 | 耳膜破洞 | PMID:38286491] ## Ear canal instrumentation, foreign bodies, and slap or blast injuries are common causes of traumatic tympanic membrane perforations\nTympanic membrane perforations (TMPs) typically present as sudden otalgia, hearing loss and bloody otorrhea in the context of a causative mechanism. Ear canal instrumentation accounts for approximately 60% of ear-related injuries (most commonly from cotton-tipped applicators).1 Diving or water sports are also well-recognized causes.",
+          "source": "knowledge_base_unreviewed",
+          "chunk_id": null,
+          "point_id": null,
+          "dense_score": null,
+          "rerank_score": null
+        }
+      ],
+      "sources": [
+        "外耳道膽脂瘤_分期與治療策略_External Auditory Canal Cholesteatoma Staging Treatment.pdf",
+        "Traumatic tympanic membrane perforations an overview.pdf",
+        "To patch or not to patch acute isolated traumatic tympanic membrane perforations a case series and systematic literature review.pdf",
+        "knowledge_base_unreviewed",
+        "knowledge_base_unreviewed"
+      ],
+      "chunk_ids": [
+        "ab7a4f1a7016b9b90814e1c4a01cb4e0b277d5ea",
+        "1f38abdd9a958fed982c45c3d7354c7cea1b0cc5",
+        "24c3a3c2f840f937539507284546e6addfa47dc9",
+        null,
+        null
+      ],
+      "reranker_enabled": false,
+      "reranker_model": "jinaai/jina-reranker-v2-base-multilingual",
+      "retrieval_time_ms": 2009,
+      "generation_time_ms": 3657,
+      "collected_at": "2026-12-05T23:57:22.597282"
+    },
+    {
+      "user_input": "若病人出現急性鼓膜穿孔，最可能的診斷為何？常見原因有哪些？在急性期應如何處置與衛教？",
+      "retrieved_contexts": [
+        "ARTICLE SUMMARY\n1. Why is this topic important?\nTraumatic perforation of the tympanic membrane\n(TPTM) is often encountered in primary otolaryngologyclinics or in the emergency department.2. What does this study attempt to show?\nThis study attempts to analyze the trauma mechanisms,\npatient demographics, perforation characteristics, andclinical outcomes of patients with TPTM.\n3. What are the key ﬁndings?",
+        "Tympanic membrane perforation\nTympanic membrane perforations are commonly associated \nwith infections (acute otitis media—AOM, chronic otitis \nmedia—COM), external trauma, or barotrauma; often, they \nheal spontaneously but sometimes tympanoplasty type I \n(myringoplasty) is required to restore the correct anatomi-\ncal continuity [13]. We registered the pictures of 30 cases \nof unilateral tympanic perforation, 12 having an acute onset \nand 18 of long-standing origin.",
+        "Corresponding Address: Doron Sagiv, MD, Department of Otolaryngology and Head and Neck Surgery, Sheba Medical Center,\nTel Hashomer, 52621, Israel\n,Abstract—Background: Traumatic perforation of the\ntympanic membrane (TPTM) is often encountered in pri-mary care or in the emergency department (ED). Several\ntherapeutic interventions have been described, but conser-\nvative follow-up until spontaneous complete recovery isthe most common choice.",
+        "[⚠️ 待醫師審查文獻 | 耳膜破洞 | PMID:32491810] Tympanic membrane perforation (TMP) refers to a rupture that disrupts this separation, creating a direct communication between the external and middle ear. Loss of membrane integrity impairs normal vibratory function and may cause conductive hearing loss. The predominant cause of TMP is acute or chronic otitis media, with acute infection likely producing ischemic changes secondary to altered middle ear pressure.",
+        "[⚠️ 待醫師審查文獻 | 耳膜破洞 | PMID:22032447] CONCLUSION: The clinical outcome of spontaneous healing of acute tympanic membrane perforations is generally associated with perforation size, aetiology and whether dry or with a serosanguenous discharge. The sequence of granulation tissue formation and epithelial migration differs during the healing of traumatic tympanic membrane formation in serosanguinous discharge conditions and dry perforation."
+      ],
+      "response": "急性鼓膜穿孔（tympanic membrane perforation）最可能的診斷是外傷性鼓膜穿孔（traumatic tympanic membrane perforation）。\n\n常見原因：\n*   急性中耳炎（acute otitis media）是主要原因，可能因中耳壓力改變造成缺血。\n*   外傷，例如異物入耳或直接撞擊。\n*   氣壓傷（barotrauma），如潛水或飛機起降。\n\n急性期處置與衛教：\n*   觀察鼓膜穿孔大小及有无感染跡象。\n*   避免進水，可使用棉花塞。\n*   若有分泌物，保持耳道乾燥。\n*   避免自行使用藥物，遵從醫囑。\n*   若聽力下降或持續疼痛，立即就醫。\n\n此答覆為生成式AI回答不是醫生。",
+      "reference": "最可能診斷為急性鼓膜穿孔。常見原因包括急性中耳炎造成鼓膜破裂、外傷（如挖耳、異物或外力撞擊）、以及壓力傷（如飛行或潛水造成的氣壓變化）。急性期處置包括疼痛控制、保持耳道乾燥避免進水、避免用力擤鼻與避免氣壓劇烈變化活動。若有感染或耳漏可考慮使用非耳毒性滴耳藥，例如 quinolone 類藥物，並避免 aminoglycoside 類滴耳劑。多數小型穿孔可在數週內自行癒合，若長時間未癒合或症狀持續應轉介耳鼻喉科評估。",
+      "faithfulness": 0.3125,
+      "answer_relevancy": 0.38182095538587535,
+      "noise_sensitivity(mode=relevant)": 0.1875,
+      "llm_context_precision_with_reference": 0.999999999975,
+      "context_recall": 1.0,
+      "context_entity_recall": 0.0,
+      "factual_correctness(mode=f1)": 0.62,
+      "context_records": [
+        {
+          "text": "ARTICLE SUMMARY\n1. Why is this topic important?\nTraumatic perforation of the tympanic membrane\n(TPTM) is often encountered in primary otolaryngologyclinics or in the emergency department.2. What does this study attempt to show?\nThis study attempts to analyze the trauma mechanisms,\npatient demographics, perforation characteristics, andclinical outcomes of patients with TPTM.\n3. What are the key ﬁndings?",
+          "source": "TRAUMATIC PERFORATION OF THE TYMPANIC MEMBRANE.pdf",
+          "chunk_id": "4eb9c60ac13f9449db278c8c63c86ae6a49fc1c9",
+          "point_id": "6696555f-e5ef-4535-b946-88fe868eb35b",
+          "dense_score": 0.8592881,
+          "rerank_score": null
+        },
+        {
+          "text": "Tympanic membrane perforation\nTympanic membrane perforations are commonly associated \nwith infections (acute otitis media—AOM, chronic otitis \nmedia—COM), external trauma, or barotrauma; often, they \nheal spontaneously but sometimes tympanoplasty type I \n(myringoplasty) is required to restore the correct anatomi-\ncal continuity [13]. We registered the pictures of 30 cases \nof unilateral tympanic perforation, 12 having an acute onset \nand 18 of long-standing origin.",
+          "source": "窄頻影像耳內視鏡_圖像綜述_Otoendoscopy Narrow Band Imaging Pictorial Review.pdf",
+          "chunk_id": "fd5ae8a3b869a5a11e8e4f575ae2d05904d4680e",
+          "point_id": "45b4be06-4d5a-4f43-af75-9ed4ac2b9a03",
+          "dense_score": 0.85707575,
+          "rerank_score": null
+        },
+        {
+          "text": "Corresponding Address: Doron Sagiv, MD, Department of Otolaryngology and Head and Neck Surgery, Sheba Medical Center,\nTel Hashomer, 52621, Israel\n,Abstract—Background: Traumatic perforation of the\ntympanic membrane (TPTM) is often encountered in pri-mary care or in the emergency department (ED). Several\ntherapeutic interventions have been described, but conser-\nvative follow-up until spontaneous complete recovery isthe most common choice.",
+          "source": "TRAUMATIC PERFORATION OF THE TYMPANIC MEMBRANE.pdf",
+          "chunk_id": "d166a0f21317d39ff58e15d8e9cab801132e618d",
+          "point_id": "220a95bc-cc17-4985-ab67-4828825b8def",
+          "dense_score": 0.83767617,
+          "rerank_score": null
+        },
+        {
+          "text": "[⚠️ 待醫師審查文獻 | 耳膜破洞 | PMID:32491810] Tympanic membrane perforation (TMP) refers to a rupture that disrupts this separation, creating a direct communication between the external and middle ear. Loss of membrane integrity impairs normal vibratory function and may cause conductive hearing loss. The predominant cause of TMP is acute or chronic otitis media, with acute infection likely producing ischemic changes secondary to altered middle ear pressure.",
+          "source": "knowledge_base_unreviewed",
+          "chunk_id": null,
+          "point_id": null,
+          "dense_score": null,
+          "rerank_score": null
+        },
+        {
+          "text": "[⚠️ 待醫師審查文獻 | 耳膜破洞 | PMID:22032447] CONCLUSION: The clinical outcome of spontaneous healing of acute tympanic membrane perforations is generally associated with perforation size, aetiology and whether dry or with a serosanguenous discharge. The sequence of granulation tissue formation and epithelial migration differs during the healing of traumatic tympanic membrane formation in serosanguinous discharge conditions and dry perforation.",
+          "source": "knowledge_base_unreviewed",
+          "chunk_id": null,
+          "point_id": null,
+          "dense_score": null,
+          "rerank_score": null
+        }
+      ],
+      "sources": [
+        "TRAUMATIC PERFORATION OF THE TYMPANIC MEMBRANE.pdf",
+        "窄頻影像耳內視鏡_圖像綜述_Otoendoscopy Narrow Band Imaging Pictorial Review.pdf",
+        "TRAUMATIC PERFORATION OF THE TYMPANIC MEMBRANE.pdf",
+        "knowledge_base_unreviewed",
+        "knowledge_base_unreviewed"
+      ],
+      "chunk_ids": [
+        "4eb9c60ac13f9449db278c8c63c86ae6a49fc1c9",
+        "fd5ae8a3b869a5a11e8e4f575ae2d05904d4680e",
+        "d166a0f21317d39ff58e15d8e9cab801132e618d",
+        null,
+        null
+      ],
+      "reranker_enabled": false,
+      "reranker_model": "jinaai/jina-reranker-v2-base-multilingual",
+      "retrieval_time_ms": 3128,
+      "generation_time_ms": 6479,
+      "collected_at": "2026-12-05T23:57:32.204392"
+    },
+    {
+      "user_input": "慢性耳膜穿孔若長期未治療可能產生哪些併發症？臨床上應如何監測與預防？",
+      "retrieved_contexts": [
+        "Tympanic membrane perforation\nTympanic membrane perforations are commonly associated \nwith infections (acute otitis media—AOM, chronic otitis \nmedia—COM), external trauma, or barotrauma; often, they \nheal spontaneously but sometimes tympanoplasty type I \n(myringoplasty) is required to restore the correct anatomi-\ncal continuity [13]. We registered the pictures of 30 cases \nof unilateral tympanic perforation, 12 having an acute onset \nand 18 of long-standing origin.",
+        "However, infection may necrose\nthe tympanic membrane, causing a spontaneous perforation.Small perforations usually heal in less than 7 days, but largerperforations may persist, cause a conductive hearing loss, and\nrequire a tympanoplasty for closure. The ossicular chain may\nalso be disrupted by necrosis of the long process of the incusrequiring ossicular reconstruction to restore hearing.",
+        "Intraoperative perforation of the tympanic \nmembrane may be seen in some patients, which may be caused by \nthe direct destruction of the lesion or ischemia of the tympanic \nmembrane caused by compression of the lesion. Intraoperatively, \nthe diameter of the surgical suction tube tip can be  used to \nestimate the size of the perforation.",
+        "[⚠️ 待醫師審查文獻 | 耳膜破洞 | PMID:32491810] Tympanic membrane perforation (TMP) refers to a rupture that disrupts this separation, creating a direct communication between the external and middle ear. Loss of membrane integrity impairs normal vibratory function and may cause conductive hearing loss. The predominant cause of TMP is acute or chronic otitis media, with acute infection likely producing ischemic changes secondary to altered middle ear pressure.",
+        "[⚠️ 待醫師審查文獻 | 耳膜破洞 | PMID:38286491] ## Ear canal instrumentation, foreign bodies, and slap or blast injuries are common causes of traumatic tympanic membrane perforations\nTympanic membrane perforations (TMPs) typically present as sudden otalgia, hearing loss and bloody otorrhea in the context of a causative mechanism. Ear canal instrumentation accounts for approximately 60% of ear-related injuries (most commonly from cotton-tipped applicators).1 Diving or water sports are also well-recognized causes."
+      ],
+      "response": "慢性耳膜穿孔（tympanic membrane perforation）長期未治療可能導致：\n\n*   **傳導性聽力損失（conductive hearing loss）**：影響聽力。\n*   **慢性中耳炎（chronic otitis media）**：增加感染風險。\n*   **聽小骨鏈（ossicular chain）損傷**：若砧骨（incus）壞死，可能需重建。\n\n**監測與預防：**\n\n*   定期耳鼻喉科追蹤檢查，評估耳漏（otorrhea）及聽力。\n*   避免自行掏耳朵，減少外傷性鼓膜穿孔（traumatic tympanic membrane perforation）風險。\n*   水上活動時，注意氣壓傷（barotrauma）的預防。\n\n此答覆為生成式AI回答不是醫生。",
+      "reference": "慢性耳膜穿孔未治療可能導致反覆耳漏與中耳感染、持續性傳導性聽力損失，以及膽脂瘤形成。膽脂瘤可能進一步侵犯中耳與乳突氣房並造成骨侵蝕，嚴重時甚至可能影響面神經等周邊結構。臨床監測包括定期耳鏡檢查觀察穿孔狀態、是否有膽脂瘤形成或持續發炎，以及定期聽力檢查。預防措施包括保持耳道乾燥、避免水進入耳內、及早治療感染，必要時由耳鼻喉科評估鼓膜修補手術（tympanoplasty）。",
+      "faithfulness": 0.7272727272727273,
+      "answer_relevancy": 0.4129027954850728,
+      "noise_sensitivity(mode=relevant)": 0.2727272727272727,
+      "llm_context_precision_with_reference": 0.9166666666361111,
+      "context_recall": 1.0,
+      "context_entity_recall": 0.0,
+      "factual_correctness(mode=f1)": 0.62,
+      "context_records": [
+        {
+          "text": "Tympanic membrane perforation\nTympanic membrane perforations are commonly associated \nwith infections (acute otitis media—AOM, chronic otitis \nmedia—COM), external trauma, or barotrauma; often, they \nheal spontaneously but sometimes tympanoplasty type I \n(myringoplasty) is required to restore the correct anatomi-\ncal continuity [13]. We registered the pictures of 30 cases \nof unilateral tympanic perforation, 12 having an acute onset \nand 18 of long-standing origin.",
+          "source": "窄頻影像耳內視鏡_圖像綜述_Otoendoscopy Narrow Band Imaging Pictorial Review.pdf",
+          "chunk_id": "fd5ae8a3b869a5a11e8e4f575ae2d05904d4680e",
+          "point_id": "45b4be06-4d5a-4f43-af75-9ed4ac2b9a03",
+          "dense_score": 0.8381857,
+          "rerank_score": null
+        },
+        {
+          "text": "However, infection may necrose\nthe tympanic membrane, causing a spontaneous perforation.Small perforations usually heal in less than 7 days, but largerperforations may persist, cause a conductive hearing loss, and\nrequire a tympanoplasty for closure. The ossicular chain may\nalso be disrupted by necrosis of the long process of the incusrequiring ossicular reconstruction to restore hearing.",
+          "source": "耳鼻喉疾病綜論_教科書章節_Otolaryngologic Disorders Textbook Chapter.pdf",
+          "chunk_id": "579268525963634b1f34df3292508b23a675bf92",
+          "point_id": "e78125f6-443d-43d6-a7e4-f95ad0fd0a31",
+          "dense_score": 0.8230783,
+          "rerank_score": null
+        },
+        {
+          "text": "Intraoperative perforation of the tympanic \nmembrane may be seen in some patients, which may be caused by \nthe direct destruction of the lesion or ischemia of the tympanic \nmembrane caused by compression of the lesion. Intraoperatively, \nthe diameter of the surgical suction tube tip can be  used to \nestimate the size of the perforation.",
+          "source": "外耳道膽脂瘤_分期與治療策略_External Auditory Canal Cholesteatoma Staging Treatment.pdf",
+          "chunk_id": "ab7a4f1a7016b9b90814e1c4a01cb4e0b277d5ea",
+          "point_id": "b0fe574e-331a-41b9-8219-7a6478902c7c",
+          "dense_score": 0.8200874,
+          "rerank_score": null
+        },
+        {
+          "text": "[⚠️ 待醫師審查文獻 | 耳膜破洞 | PMID:32491810] Tympanic membrane perforation (TMP) refers to a rupture that disrupts this separation, creating a direct communication between the external and middle ear. Loss of membrane integrity impairs normal vibratory function and may cause conductive hearing loss. The predominant cause of TMP is acute or chronic otitis media, with acute infection likely producing ischemic changes secondary to altered middle ear pressure.",
+          "source": "knowledge_base_unreviewed",
+          "chunk_id": null,
+          "point_id": null,
+          "dense_score": null,
+          "rerank_score": null
+        },
+        {
+          "text": "[⚠️ 待醫師審查文獻 | 耳膜破洞 | PMID:38286491] ## Ear canal instrumentation, foreign bodies, and slap or blast injuries are common causes of traumatic tympanic membrane perforations\nTympanic membrane perforations (TMPs) typically present as sudden otalgia, hearing loss and bloody otorrhea in the context of a causative mechanism. Ear canal instrumentation accounts for approximately 60% of ear-related injuries (most commonly from cotton-tipped applicators).1 Diving or water sports are also well-recognized causes.",
+          "source": "knowledge_base_unreviewed",
+          "chunk_id": null,
+          "point_id": null,
+          "dense_score": null,
+          "rerank_score": null
+        }
+      ],
+      "sources": [
+        "窄頻影像耳內視鏡_圖像綜述_Otoendoscopy Narrow Band Imaging Pictorial Review.pdf",
+        "耳鼻喉疾病綜論_教科書章節_Otolaryngologic Disorders Textbook Chapter.pdf",
+        "外耳道膽脂瘤_分期與治療策略_External Auditory Canal Cholesteatoma Staging Treatment.pdf",
+        "knowledge_base_unreviewed",
+        "knowledge_base_unreviewed"
+      ],
+      "chunk_ids": [
+        "fd5ae8a3b869a5a11e8e4f575ae2d05904d4680e",
+        "579268525963634b1f34df3292508b23a675bf92",
+        "ab7a4f1a7016b9b90814e1c4a01cb4e0b277d5ea",
+        null,
+        null
+      ],
+      "reranker_enabled": false,
+      "reranker_model": "jinaai/jina-reranker-v2-base-multilingual",
+      "retrieval_time_ms": 2946,
+      "generation_time_ms": 5973,
+      "collected_at": "2026-12-05T23:57:41.124364"
+    },
+    {
+      "user_input": "一名患者洗澡時耳朵進水後立即出現耳鳴與聽力下降，耳鏡檢查發現鼓膜前下象限小穿孔且周圍無明顯紅腫。最可能診斷為何？急性期應如何處置與衛教？",
+      "retrieved_contexts": [
+        "All patients were examined and diagnosed by an otolar-\nyngologist in the ED, with follow-up performed in the ear,nose, and throat outpatient clinic. A telephone survey wasperformed to obtain the missing information regarding thestatus of the tympanic membrane (TM) perforation in pa-tients who did not continue their follow-up in our outpatientclinic. Patients who suffered from TM perforation beforethe traumatic event were excluded.",
+        "This was our observation as well.Those patients who were recommended watersyringing for wax in the ear or accidental entry of\nwater during bath came with discharge in their ears. If\nthe perforation fails to close spontaneously within 3 –6\nmonths (in the absence of secondary infection), surgicalclosure is indicated [10,12]. TMP leads to an increase in\nacoustic coupling by 10 –20 db, caused by loss of the\nshielding effect of intact TMs [18].",
+        "Perforation sympt oms may include pain, decr ease in \nhearing , bloody otorrhea, tinnitus, vertig o, fullness in the \near, audible whis tling of sound during snee zing or when \nblowing the nose, and purulen t drainag e when infected \nespecially when the canal is not kept dry [5]. The hearing \nloss is said to have a linear relationship with the size of the \nperforation [6].\nDiagnosis is usually based on the clinical history, \notomicr oscopy and impedance studies of the tympanic \nmembr ane.",
+        "[⚠️ 待醫師審查文獻 | 耳膜破洞 | PMID:38286491] ## Perforations may be diagnosed on otoscopy findings alone\nAdditionally, absence of tympanic membrane mobility on pneumatic otoscopy or conductive hearing loss on tuning fork examination (tuning fork pressed on forehead heard more loudly in the affected ear) can help establish the diagnosis.",
+        "[⚠️ 待醫師審查文獻 | 耳膜破洞 | PMID:38286491] ## Ear canal instrumentation, foreign bodies, and slap or blast injuries are common causes of traumatic tympanic membrane perforations\nTympanic membrane perforations (TMPs) typically present as sudden otalgia, hearing loss and bloody otorrhea in the context of a causative mechanism. Ear canal instrumentation accounts for approximately 60% of ear-related injuries (most commonly from cotton-tipped applicators).1 Diving or water sports are also well-recognized causes."
+      ],
+      "response": "最可能診斷為外傷性鼓膜穿孔 (traumatic tympanic membrane perforation)。患者洗澡時耳朵進水可能造成鼓膜穿孔，引發耳鳴 (tinnitus) 與傳導性聽力損失 (conductive hearing loss)。\n\n**急性期處置與衛教：**\n\n1.  保持耳道乾燥，避免進水。\n2.  觀察耳漏 (otorrhea) 是否有感染變化。\n3.  若耳漏持續或出現其他症狀 (耳痛、發燒)，應回診評估。\n4.  若穿孔未在3-6個月內自行癒合，可能需要手術縫合。\n\n此答覆為生成式AI回答不是醫生。",
+      "reference": "最可能診斷為外傷性鼓膜穿孔。急性期處置包括保持耳道乾燥避免進水、避免挖耳與用力擤鼻、暫時避免游泳或潛水等活動。若無感染跡象通常可先觀察，多數小型穿孔可自行癒合。若出現耳漏或感染風險可使用非耳毒性滴耳藥並安排耳鼻喉科追蹤與必要的聽力檢查。",
+      "faithfulness": 0.8461538461538461,
+      "answer_relevancy": 0.44328049777873835,
+      "noise_sensitivity(mode=relevant)": 0.38461538461538464,
+      "llm_context_precision_with_reference": 0.6791666666496875,
+      "context_recall": 1.0,
+      "context_entity_recall": 0.0,
+      "factual_correctness(mode=f1)": 0.47,
+      "context_records": [
+        {
+          "text": "All patients were examined and diagnosed by an otolar-\nyngologist in the ED, with follow-up performed in the ear,nose, and throat outpatient clinic. A telephone survey wasperformed to obtain the missing information regarding thestatus of the tympanic membrane (TM) perforation in pa-tients who did not continue their follow-up in our outpatientclinic. Patients who suffered from TM perforation beforethe traumatic event were excluded.",
+          "source": "TRAUMATIC PERFORATION OF THE TYMPANIC MEMBRANE.pdf",
+          "chunk_id": "ee1243ae49d9a8356d3607b73fc413c2630e83be",
+          "point_id": "be75cc40-99cd-4061-8355-70e4d358aee7",
+          "dense_score": 0.78986204,
+          "rerank_score": null
+        },
+        {
+          "text": "This was our observation as well.Those patients who were recommended watersyringing for wax in the ear or accidental entry of\nwater during bath came with discharge in their ears. If\nthe perforation fails to close spontaneously within 3 –6\nmonths (in the absence of secondary infection), surgicalclosure is indicated [10,12]. TMP leads to an increase in\nacoustic coupling by 10 –20 db, caused by loss of the\nshielding effect of intact TMs [18].",
+          "source": "Traumatic tympanic membrane perforations an overview.pdf",
+          "chunk_id": "f7a6c401bb8d15665c986ebd3725543e75237c98",
+          "point_id": "4dd988b6-b74e-400d-a0ba-6d43b3e03c13",
+          "dense_score": 0.7798828,
+          "rerank_score": null
+        },
+        {
+          "text": "Perforation sympt oms may include pain, decr ease in \nhearing , bloody otorrhea, tinnitus, vertig o, fullness in the \near, audible whis tling of sound during snee zing or when \nblowing the nose, and purulen t drainag e when infected \nespecially when the canal is not kept dry [5]. The hearing \nloss is said to have a linear relationship with the size of the \nperforation [6].\nDiagnosis is usually based on the clinical history, \notomicr oscopy and impedance studies of the tympanic \nmembr ane.",
+          "source": "Traumatic Tympanic Membrane Perforation in Lokoja, Nigeria.pdf",
+          "chunk_id": "7acd34b6bed42e5ac1be23c0b94c2076062a3957",
+          "point_id": "459f0706-82ba-41a1-b2fc-0e1cf72dab11",
+          "dense_score": 0.7775494,
+          "rerank_score": null
+        },
+        {
+          "text": "[⚠️ 待醫師審查文獻 | 耳膜破洞 | PMID:38286491] ## Perforations may be diagnosed on otoscopy findings alone\nAdditionally, absence of tympanic membrane mobility on pneumatic otoscopy or conductive hearing loss on tuning fork examination (tuning fork pressed on forehead heard more loudly in the affected ear) can help establish the diagnosis.",
+          "source": "knowledge_base_unreviewed",
+          "chunk_id": null,
+          "point_id": null,
+          "dense_score": null,
+          "rerank_score": null
+        },
+        {
+          "text": "[⚠️ 待醫師審查文獻 | 耳膜破洞 | PMID:38286491] ## Ear canal instrumentation, foreign bodies, and slap or blast injuries are common causes of traumatic tympanic membrane perforations\nTympanic membrane perforations (TMPs) typically present as sudden otalgia, hearing loss and bloody otorrhea in the context of a causative mechanism. Ear canal instrumentation accounts for approximately 60% of ear-related injuries (most commonly from cotton-tipped applicators).1 Diving or water sports are also well-recognized causes.",
+          "source": "knowledge_base_unreviewed",
+          "chunk_id": null,
+          "point_id": null,
+          "dense_score": null,
+          "rerank_score": null
+        }
+      ],
+      "sources": [
+        "TRAUMATIC PERFORATION OF THE TYMPANIC MEMBRANE.pdf",
+        "Traumatic tympanic membrane perforations an overview.pdf",
+        "Traumatic Tympanic Membrane Perforation in Lokoja, Nigeria.pdf",
+        "knowledge_base_unreviewed",
+        "knowledge_base_unreviewed"
+      ],
+      "chunk_ids": [
+        "ee1243ae49d9a8356d3607b73fc413c2630e83be",
+        "f7a6c401bb8d15665c986ebd3725543e75237c98",
+        "7acd34b6bed42e5ac1be23c0b94c2076062a3957",
+        null,
+        null
+      ],
+      "reranker_enabled": false,
+      "reranker_model": "jinaai/jina-reranker-v2-base-multilingual",
+      "retrieval_time_ms": 4461,
+      "generation_time_ms": 5772,
+      "collected_at": "2026-12-05T23:57:51.357350"
+    }
+  ]
+}
